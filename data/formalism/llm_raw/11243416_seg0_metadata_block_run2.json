@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11243416_seg0",
+    "block": "metadata_block",
+    "run": 2,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 9674,
+    "completion_tokens": 29,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:25:49.813382+00:00"
+  },
+  "raw_content": "{\"outcome_of_decision\": \"partial\", \"field_of_law\": \"criminal\", \"institution_of_intervention\": \"judicial\"}",
+  "parsed": {
+    "outcome_of_decision": "partial",
+    "field_of_law": "criminal",
+    "institution_of_intervention": "judicial"
+  }
+}

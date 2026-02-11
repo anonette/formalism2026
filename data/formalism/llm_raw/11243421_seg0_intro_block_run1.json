@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "segment_id": "11243421_seg0",
+    "block": "intro_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 1818,
+    "completion_tokens": 38,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:26:56.959397+00:00"
+  },
+  "raw_content": "{\"legal_intro\": 2, \"policy_intro\": 1, \"ideological_intro\": 0, \"facts_in_intro\": 1, \"jurisdiction_intro\": 2}",
+  "parsed": {
+    "legal_intro": 2,
+    "policy_intro": 1,
+    "ideological_intro": 0,
+    "facts_in_intro": 1,
+    "jurisdiction_intro": 2
+  }
+}

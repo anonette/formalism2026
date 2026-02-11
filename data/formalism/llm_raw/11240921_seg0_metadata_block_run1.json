@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11240921_seg0",
+    "block": "metadata_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 1792,
+    "completion_tokens": 28,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:19:55.490857+00:00"
+  },
+  "raw_content": "{\"outcome_of_decision\": \"partial\", \"field_of_law\": \"constitutional\", \"institution_of_intervention\": \"state\"}",
+  "parsed": {
+    "outcome_of_decision": "partial",
+    "field_of_law": "constitutional",
+    "institution_of_intervention": "state"
+  }
+}

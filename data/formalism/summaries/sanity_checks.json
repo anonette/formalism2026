@@ -1,0 +1,192 @@
+[
+  {
+    "check": "frozen_variables_present",
+    "status": "PASS",
+    "detail": "All 32 variables present"
+  },
+  {
+    "check": "range_legal_intro",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_policy_intro",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_ideological_intro",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_facts_in_intro",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_jurisdiction_intro",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_extra_legal_research",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_cultural_references",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1)}"
+  },
+  {
+    "check": "range_interdisciplinary_differences",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_balancing",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_statutory_purpose",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_principles_invoked",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_first_person_reflection",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1)}"
+  },
+  {
+    "check": "range_discretion_acknowledged",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_difficulty_acknowledged",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_intervention_issue",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1)}"
+  },
+  {
+    "check": "range_authority_to_intervene",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_innovation_claim",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_implementation_concern",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_forwarded_for_implementation",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_overcoming_implementation",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1)}"
+  },
+  {
+    "check": "range_personal_experience",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1)}"
+  },
+  {
+    "check": "range_slang_idioms",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1)}"
+  },
+  {
+    "check": "range_poetic_style",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_facts_feelings",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_facts_previous_instance",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_legal_vs_factual_truth",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_relational_perspective",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_individual_rights",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_community_reference",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "range_outcome_of_decision",
+    "status": "PASS",
+    "detail": "Values: {'rejected', 'other', 'accepted', 'partial'}"
+  },
+  {
+    "check": "range_field_of_law",
+    "status": "PASS",
+    "detail": "Values: {'tax', 'contract', 'environmental', 'administrative', 'corporate', 'other', 'immigration', 'tort', 'labor', 'constitutional', 'civil_rights', 'criminal'}"
+  },
+  {
+    "check": "range_institution_of_intervention",
+    "status": "PASS",
+    "detail": "Values: {'none', 'legislative', 'judicial', 'executive', 'state', 'agency'}"
+  },
+  {
+    "check": "allowed_values_authority_to_intervene",
+    "status": "PASS",
+    "detail": "Values: {np.int64(0), np.int64(1), np.int64(2)}"
+  },
+  {
+    "check": "requires_authority_to_intervene_when_intervention_issue_1",
+    "status": "PASS",
+    "detail": "Rows violating requirement: 0"
+  },
+  {
+    "check": "no_fully_null_rows",
+    "status": "PASS",
+    "detail": "0 rows with all variables null"
+  },
+  {
+    "check": "segment_id_unique",
+    "status": "PASS",
+    "detail": "0 duplicate segment_ids"
+  },
+  {
+    "check": "no_zero_word_count",
+    "status": "PASS",
+    "detail": "0 segments with 0 word count"
+  }
+]

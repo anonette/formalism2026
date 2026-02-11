@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11243467_seg0",
+    "block": "metadata_block",
+    "run": 2,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 1152,
+    "completion_tokens": 29,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:35:20.276468+00:00"
+  },
+  "raw_content": "{\"outcome_of_decision\": \"other\", \"field_of_law\": \"corporate\", \"institution_of_intervention\": \"none\"}",
+  "parsed": {
+    "outcome_of_decision": "other",
+    "field_of_law": "corporate",
+    "institution_of_intervention": "none"
+  }
+}

@@ -1,0 +1,3069 @@
+[
+  {
+    "opinion_id": 11124829,
+    "cluster_id": 10658242,
+    "n_segments": 6,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11124829_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 240,
+        "confidence": "medium",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11124829_seg1",
+        "author_name": "Barrett",
+        "segment_type": "concurrence",
+        "word_count": 1364,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "BARRETT, J., concurring"
+      },
+      {
+        "segment_id": "11124829_seg2",
+        "author_name": "Roberts",
+        "segment_type": "concurrence",
+        "word_count": 226,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": "Opinion of ROBERTS, C. J."
+      },
+      {
+        "segment_id": "11124829_seg3",
+        "author_name": "Gorsuch",
+        "segment_type": "concurrence",
+        "word_count": 1477,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of GORSUCH, J."
+      },
+      {
+        "segment_id": "11124829_seg4",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 586,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of KAVANAUGH, J."
+      },
+      {
+        "segment_id": "11124829_seg5",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 6621,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of JACKSON, J."
+      }
+    ]
+  },
+  {
+    "opinion_id": 11134336,
+    "cluster_id": 10667749,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11134336_seg0",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 3022,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "KAVANAUGH, J., concurring"
+      },
+      {
+        "segment_id": "11134336_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 6841,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11142107,
+    "cluster_id": 10675520,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11142107_seg0",
+        "author_name": "Kagan",
+        "segment_type": "dissent",
+        "word_count": 709,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "KAGAN, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11145155,
+    "cluster_id": 10678568,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11145155_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 251,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11145155_seg1",
+        "author_name": "Kagan",
+        "segment_type": "dissent",
+        "word_count": 2504,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "KAGAN, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11157017,
+    "cluster_id": 10690430,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11157017_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 256,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11157017_seg1",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 1109,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11168187,
+    "cluster_id": 10701600,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [
+      "No authored headers detected — single segment fallback"
+    ],
+    "segments": [
+      {
+        "segment_id": "11168187_seg0",
+        "author_name": "",
+        "segment_type": "unsegmented",
+        "word_count": 1053,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": ""
+      }
+    ]
+  },
+  {
+    "opinion_id": 11168188,
+    "cluster_id": 10701601,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [
+      "No authored headers detected — single segment fallback"
+    ],
+    "segments": [
+      {
+        "segment_id": "11168188_seg0",
+        "author_name": "",
+        "segment_type": "unsegmented",
+        "word_count": 251,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": ""
+      }
+    ]
+  },
+  {
+    "opinion_id": 11168189,
+    "cluster_id": 10701602,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11168189_seg0",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 2420,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11171208,
+    "cluster_id": 10704621,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11171208_seg0",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 3966,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11176501,
+    "cluster_id": 10709914,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11176501_seg0",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 2698,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11177002,
+    "cluster_id": 10710415,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11177002_seg0",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 2698,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11177003,
+    "cluster_id": 10710416,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11177003_seg0",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 2698,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11198703,
+    "cluster_id": 10732118,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11198703_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 261,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11198703_seg1",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 3699,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11200672,
+    "cluster_id": 10734087,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11200672_seg0",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 2139,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "GORSUCH, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11204022,
+    "cluster_id": 10737437,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11204022_seg0",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 590,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "ALITO, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11207923,
+    "cluster_id": 10741338,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11207923_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 1576,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11207924,
+    "cluster_id": 10741339,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11207924_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 921,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11207967,
+    "cluster_id": 10741382,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11207967_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 677,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11207967_seg1",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 2753,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "THOMAS, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11214368,
+    "cluster_id": 10747783,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11214368_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 267,
+        "confidence": "medium",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11214368_seg1",
+        "author_name": "Alito",
+        "segment_type": "concurrence",
+        "word_count": 560,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "ALITO, J., concurring"
+      },
+      {
+        "segment_id": "11214368_seg2",
+        "author_name": "Kagan",
+        "segment_type": "dissent",
+        "word_count": 5455,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "KAGAN, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11215660,
+    "cluster_id": 10749075,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [
+      "No authored headers detected — single segment fallback"
+    ],
+    "segments": [
+      {
+        "segment_id": "11215660_seg0",
+        "author_name": "",
+        "segment_type": "unsegmented",
+        "word_count": 841,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": ""
+      }
+    ]
+  },
+  {
+    "opinion_id": 11215661,
+    "cluster_id": 10749076,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11215661_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 255,
+        "confidence": "medium",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11230785,
+    "cluster_id": 10764200,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11230785_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 567,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11230785_seg1",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 1557,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "KAVANAUGH, J., concurring in judgment"
+      },
+      {
+        "segment_id": "11230785_seg2",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 5116,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "ALITO, J., dissenting"
+      },
+      {
+        "segment_id": "11230785_seg3",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 586,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "GORSUCH, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11233227,
+    "cluster_id": 10766642,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11233227_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 567,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11233227_seg1",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 1556,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "KAVANAUGH, J., concurring in judgment"
+      },
+      {
+        "segment_id": "11233227_seg2",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 5113,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "ALITO, J., dissenting"
+      },
+      {
+        "segment_id": "11233227_seg3",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 586,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "GORSUCH, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11239035,
+    "cluster_id": 10772450,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11239035_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 1829,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11239035_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "majority",
+        "word_count": 8287,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS,"
+      },
+      {
+        "segment_id": "11239035_seg2",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 1733,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., concurring"
+      },
+      {
+        "segment_id": "11239035_seg3",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 8004,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "GORSUCH, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11240827,
+    "cluster_id": 10774242,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11240827_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 1239,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11240827_seg1",
+        "author_name": "Jackson",
+        "segment_type": "majority",
+        "word_count": 6208,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., delivered the opinion of the Court with respect to Parts I,"
+      },
+      {
+        "segment_id": "11240827_seg2",
+        "author_name": "Gorsuch",
+        "segment_type": "concurrence",
+        "word_count": 1736,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "GORSUCH, J., concurring in part"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11240920,
+    "cluster_id": 10774335,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11240920_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 761,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11240920_seg1",
+        "author_name": "Kagan",
+        "segment_type": "majority",
+        "word_count": 3501,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "KAGAN, J., delivered the opinion for a unanimous Court. SOTOMAYOR,"
+      },
+      {
+        "segment_id": "11240920_seg2",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 1741,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., concurring"
+      },
+      {
+        "segment_id": "11240920_seg3",
+        "author_name": "Gorsuch",
+        "segment_type": "concurrence",
+        "word_count": 1022,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "GORSUCH, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11240921,
+    "cluster_id": 10774336,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11240921_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 955,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11240921_seg1",
+        "author_name": "Roberts",
+        "segment_type": "majority",
+        "word_count": 3285,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "ROBERTS, C. J., delivered the opinion of the Court, in which ALITO,"
+      },
+      {
+        "segment_id": "11240921_seg2",
+        "author_name": "Barrett",
+        "segment_type": "concurrence",
+        "word_count": 1345,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "BARRETT, J., concurring in judgment"
+      },
+      {
+        "segment_id": "11240921_seg3",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 6691,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11241154,
+    "cluster_id": 10774569,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11241154_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 949,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11241154_seg1",
+        "author_name": "Roberts",
+        "segment_type": "majority",
+        "word_count": 3275,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "ROBERTS, C. J., delivered the opinion of the Court, in which THOMAS,"
+      },
+      {
+        "segment_id": "11241154_seg2",
+        "author_name": "Barrett",
+        "segment_type": "concurrence",
+        "word_count": 1339,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "BARRETT, J., concurring in judgment"
+      },
+      {
+        "segment_id": "11241154_seg3",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 6675,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11241193,
+    "cluster_id": 10774608,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11241193_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 1239,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11241193_seg1",
+        "author_name": "Jackson",
+        "segment_type": "majority",
+        "word_count": 6208,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., delivered the opinion of the Court with respect to Parts I,"
+      },
+      {
+        "segment_id": "11241193_seg2",
+        "author_name": "Gorsuch",
+        "segment_type": "concurrence",
+        "word_count": 1736,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "GORSUCH, J., concurring in part"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243337,
+    "cluster_id": 10776750,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243337_seg0",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 2106,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243338,
+    "cluster_id": 10776751,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243338_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 516,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243338_seg1",
+        "author_name": "Kavanaugh",
+        "segment_type": "majority",
+        "word_count": 1510,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "KAVANAUGH, J., delivered the opinion for a unanimous Court. THOMAS,"
+      },
+      {
+        "segment_id": "11243338_seg2",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 6007,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "THOMAS, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243339,
+    "cluster_id": 10776752,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243339_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 796,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243339_seg1",
+        "author_name": "Alito",
+        "segment_type": "majority",
+        "word_count": 1953,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J.,"
+      },
+      {
+        "segment_id": "11243339_seg2",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 259,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": "SOTOMAYOR, J., concurring in judgment"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243340,
+    "cluster_id": 10776753,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243340_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 874,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243340_seg1",
+        "author_name": "Barrett",
+        "segment_type": "majority",
+        "word_count": 3717,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS,"
+      },
+      {
+        "segment_id": "11243340_seg2",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 4439,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "JACKSON, J., concurring in judgment"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243402,
+    "cluster_id": 10776815,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243402_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 1199,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243403,
+    "cluster_id": 10776816,
+    "n_segments": 6,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243403_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 9282,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243403_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 1405,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243403_seg2",
+        "author_name": "Alito",
+        "segment_type": "concurrence",
+        "word_count": 716,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., concurring"
+      },
+      {
+        "segment_id": "11243403_seg3",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 3763,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., concurring"
+      },
+      {
+        "segment_id": "11243403_seg4",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 14696,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., dissenting"
+      },
+      {
+        "segment_id": "11243403_seg5",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 7951,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243404,
+    "cluster_id": 10776817,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243404_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 15049,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243404_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 3867,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243404_seg2",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 13488,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243405,
+    "cluster_id": 10776818,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243405_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 13788,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243405_seg1",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 13171,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243406,
+    "cluster_id": 10776819,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243406_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 12745,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243406_seg1",
+        "author_name": "Kagan",
+        "segment_type": "dissent",
+        "word_count": 8000,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kagan, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243407,
+    "cluster_id": 10776820,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243407_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 12923,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243407_seg1",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 4199,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., concurring"
+      },
+      {
+        "segment_id": "11243407_seg2",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 302,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., concurring"
+      },
+      {
+        "segment_id": "11243407_seg3",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 13568,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243408,
+    "cluster_id": 10776821,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243408_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 4933,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243408_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 1404,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243408_seg2",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 8282,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., dissenting in part"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243409,
+    "cluster_id": 10776822,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243409_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 8766,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243409_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 3879,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243409_seg2",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 7503,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243410,
+    "cluster_id": 10776823,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243410_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 3985,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243410_seg1",
+        "author_name": "Jackson",
+        "segment_type": "unknown",
+        "word_count": 2444,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Jackson, J."
+      },
+      {
+        "segment_id": "11243410_seg2",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 7536,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243411,
+    "cluster_id": 10776824,
+    "n_segments": 4,
+    "coverage_ratio": 0.9987,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243411_seg0",
+        "author_name": "Sotomayor",
+        "segment_type": "majority",
+        "word_count": 4666,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., delivered the opinion of the Court, in which Roberts,"
+      },
+      {
+        "segment_id": "11243411_seg1",
+        "author_name": "Barrett",
+        "segment_type": "concurrence",
+        "word_count": 302,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Barrett, J."
+      },
+      {
+        "segment_id": "11243411_seg2",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 5673,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      },
+      {
+        "segment_id": "11243411_seg3",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 6421,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243412,
+    "cluster_id": 10776825,
+    "n_segments": 5,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243412_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 3943,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243412_seg1",
+        "author_name": "Gorsuch",
+        "segment_type": "unknown",
+        "word_count": 2295,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Gorsuch, J."
+      },
+      {
+        "segment_id": "11243412_seg2",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 2902,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Thomas, J."
+      },
+      {
+        "segment_id": "11243412_seg3",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 330,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Sotomayor, J."
+      },
+      {
+        "segment_id": "11243412_seg4",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 8570,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243413,
+    "cluster_id": 10776826,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243413_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 6907,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243413_seg1",
+        "author_name": "Kagan",
+        "segment_type": "dissent",
+        "word_count": 5706,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kagan, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243414,
+    "cluster_id": 10776827,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243414_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 6727,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243414_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 7088,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring in judgment"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243415,
+    "cluster_id": 10776828,
+    "n_segments": 2,
+    "coverage_ratio": 0.9996,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243415_seg0",
+        "author_name": "Barrett",
+        "segment_type": "majority",
+        "word_count": 4457,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Barrett, J., delivered the opinion of the Court, in which Roberts,"
+      },
+      {
+        "segment_id": "11243415_seg1",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 6103,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243416,
+    "cluster_id": 10776829,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243416_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 5664,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243416_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 635,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Sotomayor, J."
+      },
+      {
+        "segment_id": "11243416_seg2",
+        "author_name": "Jackson",
+        "segment_type": "unknown",
+        "word_count": 655,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Jackson, J."
+      },
+      {
+        "segment_id": "11243416_seg3",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 6370,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243417,
+    "cluster_id": 10776830,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243417_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 7388,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243417_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 676,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., dissenting"
+      },
+      {
+        "segment_id": "11243417_seg2",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 6146,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243418,
+    "cluster_id": 10776831,
+    "n_segments": 6,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243418_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 9156,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243418_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 6989,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243418_seg2",
+        "author_name": "Barrett",
+        "segment_type": "concurrence",
+        "word_count": 3464,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Barrett, J., concurring"
+      },
+      {
+        "segment_id": "11243418_seg3",
+        "author_name": "Alito",
+        "segment_type": "concurrence",
+        "word_count": 7348,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Alito, J."
+      },
+      {
+        "segment_id": "11243418_seg4",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 10212,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., dissenting"
+      },
+      {
+        "segment_id": "11243418_seg5",
+        "author_name": "Kagan",
+        "segment_type": "dissent",
+        "word_count": 669,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kagan, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243419,
+    "cluster_id": 10776832,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243419_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 5431,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243419_seg1",
+        "author_name": "Barrett",
+        "segment_type": "dissent",
+        "word_count": 5807,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Barrett, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243420,
+    "cluster_id": 10776833,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243420_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 4076,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243420_seg1",
+        "author_name": "Gorsuch",
+        "segment_type": "concurrence",
+        "word_count": 220,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., concurring in judgment"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243421,
+    "cluster_id": 10776834,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243421_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 7553,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243421_seg1",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 8299,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243422,
+    "cluster_id": 10776835,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243422_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 6473,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243422_seg1",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 5067,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243423,
+    "cluster_id": 10776836,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [
+      "No authored headers detected — single segment fallback"
+    ],
+    "segments": [
+      {
+        "segment_id": "11243423_seg0",
+        "author_name": "",
+        "segment_type": "unsegmented",
+        "word_count": 4804,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": ""
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243424,
+    "cluster_id": 10776837,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [
+      "No authored headers detected — single segment fallback"
+    ],
+    "segments": [
+      {
+        "segment_id": "11243424_seg0",
+        "author_name": "",
+        "segment_type": "unsegmented",
+        "word_count": 4944,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": ""
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243425,
+    "cluster_id": 10776838,
+    "n_segments": 3,
+    "coverage_ratio": 0.9865,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243425_seg0",
+        "author_name": "Sotomayor",
+        "segment_type": "majority",
+        "word_count": 4614,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., delivered the opinion of the Court, in which Roberts,"
+      },
+      {
+        "segment_id": "11243425_seg1",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 691,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., concurring in judgment"
+      },
+      {
+        "segment_id": "11243425_seg2",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 598,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243426,
+    "cluster_id": 10776839,
+    "n_segments": 2,
+    "coverage_ratio": 0.9926,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243426_seg0",
+        "author_name": "Gorsuch",
+        "segment_type": "majority",
+        "word_count": 5860,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., delivered the opinion for a unanimous Court. Soto-"
+      },
+      {
+        "segment_id": "11243426_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 2173,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243427,
+    "cluster_id": 10776840,
+    "n_segments": 2,
+    "coverage_ratio": 0.9906,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243427_seg0",
+        "author_name": "Barrett",
+        "segment_type": "majority",
+        "word_count": 2756,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Barrett, J., delivered the opinion of the Court, in which Roberts,"
+      },
+      {
+        "segment_id": "11243427_seg1",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 4015,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243428,
+    "cluster_id": 10776841,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243428_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 4589,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243428_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 1391,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243428_seg2",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 1877,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243429,
+    "cluster_id": 10776842,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243429_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 5440,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243429_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 329,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243429_seg2",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 1080,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243430,
+    "cluster_id": 10776843,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243430_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 286,
+        "confidence": "medium",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam."
+      },
+      {
+        "segment_id": "11243430_seg1",
+        "author_name": "Kavanaugh",
+        "segment_type": "dissent",
+        "word_count": 1843,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243431,
+    "cluster_id": 10776844,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243431_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 4668,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243431_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 5038,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243431_seg2",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 3203,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243432,
+    "cluster_id": 10776845,
+    "n_segments": 1,
+    "coverage_ratio": 0.9928,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243432_seg0",
+        "author_name": "Alito",
+        "segment_type": "majority",
+        "word_count": 4270,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., delivered the opinion for a unanimous Court."
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243433,
+    "cluster_id": 10776846,
+    "n_segments": 2,
+    "coverage_ratio": 0.9965,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243433_seg0",
+        "author_name": "Thomas",
+        "segment_type": "majority",
+        "word_count": 3675,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., delivered the opinion of the Court, in which Roberts, C. J.,"
+      },
+      {
+        "segment_id": "11243433_seg1",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 2049,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Jackson, J."
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243434,
+    "cluster_id": 10776847,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243434_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 2687,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243434_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 4816,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243435,
+    "cluster_id": 10776848,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243435_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 7271,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243435_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 3869,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., concurring in judgment"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243436,
+    "cluster_id": 10776849,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243436_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 1023,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243437,
+    "cluster_id": 10776850,
+    "n_segments": 4,
+    "coverage_ratio": 0.9984,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243437_seg0",
+        "author_name": "Barrett",
+        "segment_type": "unknown",
+        "word_count": 6415,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Barrett, J., delivered the opinion of the Court, in which Roberts,"
+      },
+      {
+        "segment_id": "11243437_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 3770,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243437_seg2",
+        "author_name": "Gorsuch",
+        "segment_type": "concurrence",
+        "word_count": 4091,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Gorsuch, J."
+      },
+      {
+        "segment_id": "11243437_seg3",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 2792,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., concurring in judgment"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243438,
+    "cluster_id": 10776851,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243438_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 2480,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      },
+      {
+        "segment_id": "11243438_seg1",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 345,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., concurring"
+      },
+      {
+        "segment_id": "11243438_seg2",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 4894,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243439,
+    "cluster_id": 10776852,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243439_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 2893,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243439_seg1",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 2376,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243440,
+    "cluster_id": 10776853,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243440_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 5342,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243440_seg1",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 5699,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243441,
+    "cluster_id": 10776854,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243441_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 5233,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243441_seg1",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 6124,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243442,
+    "cluster_id": 10776855,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243442_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 5940,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243442_seg1",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 5895,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      },
+      {
+        "segment_id": "11243442_seg2",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 3427,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., dissenting"
+      },
+      {
+        "segment_id": "11243442_seg3",
+        "author_name": "Barrett",
+        "segment_type": "dissent",
+        "word_count": 1140,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Barrett, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243443,
+    "cluster_id": 10776856,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243443_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 4977,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243443_seg1",
+        "author_name": "Alito",
+        "segment_type": "concurrence",
+        "word_count": 1135,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243444,
+    "cluster_id": 10776857,
+    "n_segments": 4,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243444_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 1083,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      },
+      {
+        "segment_id": "11243444_seg1",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 344,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., concurring"
+      },
+      {
+        "segment_id": "11243444_seg2",
+        "author_name": "Sotomayor",
+        "segment_type": "dissent",
+        "word_count": 5575,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., dissenting"
+      },
+      {
+        "segment_id": "11243444_seg3",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 586,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243445,
+    "cluster_id": 10776858,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243445_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 432,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam."
+      },
+      {
+        "segment_id": "11243445_seg1",
+        "author_name": "Kagan",
+        "segment_type": "dissent",
+        "word_count": 317,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kagan, J., dissenting"
+      },
+      {
+        "segment_id": "11243445_seg2",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 5873,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243446,
+    "cluster_id": 10776859,
+    "n_segments": 3,
+    "coverage_ratio": 0.9967,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243446_seg0",
+        "author_name": "Barrett",
+        "segment_type": "majority",
+        "word_count": 6356,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Barrett, J., delivered the opinion of the Court, in which Sotomayor,"
+      },
+      {
+        "segment_id": "11243446_seg1",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 3392,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      },
+      {
+        "segment_id": "11243446_seg2",
+        "author_name": "Kavanaugh",
+        "segment_type": "dissent",
+        "word_count": 9032,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243447,
+    "cluster_id": 10776860,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243447_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 14793,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243447_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 381,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243448,
+    "cluster_id": 10776861,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243448_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 5835,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243448_seg1",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 991,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243449,
+    "cluster_id": 10776862,
+    "n_segments": 6,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243449_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 8091,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243449_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 334,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., concurring"
+      },
+      {
+        "segment_id": "11243449_seg2",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 321,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., concurring"
+      },
+      {
+        "segment_id": "11243449_seg3",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 306,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., concurring"
+      },
+      {
+        "segment_id": "11243449_seg4",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 8472,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      },
+      {
+        "segment_id": "11243449_seg5",
+        "author_name": "Alito",
+        "segment_type": "dissent",
+        "word_count": 1755,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243450,
+    "cluster_id": 10776863,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243450_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 2699,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243450_seg1",
+        "author_name": "Alito",
+        "segment_type": "concurrence",
+        "word_count": 1064,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., concurring"
+      },
+      {
+        "segment_id": "11243450_seg2",
+        "author_name": "Jackson",
+        "segment_type": "concurrence",
+        "word_count": 580,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243451,
+    "cluster_id": 10776864,
+    "n_segments": 2,
+    "coverage_ratio": 0.9927,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243451_seg0",
+        "author_name": "Thomas",
+        "segment_type": "majority",
+        "word_count": 5016,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., delivered the opinion of the Court, in which Roberts, C. J.,"
+      },
+      {
+        "segment_id": "11243451_seg1",
+        "author_name": "Gorsuch",
+        "segment_type": "dissent",
+        "word_count": 6770,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243452,
+    "cluster_id": 10776865,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243452_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 5238,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243452_seg1",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 6473,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243453,
+    "cluster_id": 10776866,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243453_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 6588,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243453_seg1",
+        "author_name": "Barrett",
+        "segment_type": "dissent",
+        "word_count": 4521,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Barrett, J., dissenting in part"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243454,
+    "cluster_id": 10776867,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [
+      "No authored headers detected — single segment fallback"
+    ],
+    "segments": [
+      {
+        "segment_id": "11243454_seg0",
+        "author_name": "",
+        "segment_type": "unsegmented",
+        "word_count": 4604,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": ""
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243455,
+    "cluster_id": 10776868,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243455_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 2400,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243455_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "concurrence",
+        "word_count": 1373,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Sotomayor, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243456,
+    "cluster_id": 10776869,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243456_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 4716,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243456_seg1",
+        "author_name": "Jackson",
+        "segment_type": "dissent",
+        "word_count": 6285,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243457,
+    "cluster_id": 10776870,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243457_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 9726,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243457_seg1",
+        "author_name": "Barrett",
+        "segment_type": "unknown",
+        "word_count": 1440,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Barrett, J."
+      },
+      {
+        "segment_id": "11243457_seg2",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 15407,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243458,
+    "cluster_id": 10776871,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243458_seg0",
+        "author_name": "Court",
+        "segment_type": "per_curiam",
+        "word_count": 4268,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243458_seg1",
+        "author_name": "Thomas",
+        "segment_type": "concurrence",
+        "word_count": 4046,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., concurring"
+      },
+      {
+        "segment_id": "11243458_seg2",
+        "author_name": "Kavanaugh",
+        "segment_type": "concurrence",
+        "word_count": 236,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": "Kavanaugh, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243459,
+    "cluster_id": 10776872,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243459_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 3155,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243459_seg1",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 4274,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243460,
+    "cluster_id": 10776873,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [
+      "No authored headers detected — single segment fallback"
+    ],
+    "segments": [
+      {
+        "segment_id": "11243460_seg0",
+        "author_name": "",
+        "segment_type": "unsegmented",
+        "word_count": 7411,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": ""
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243461,
+    "cluster_id": 10776874,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243461_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 3387,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      },
+      {
+        "segment_id": "11243461_seg1",
+        "author_name": "Alito",
+        "segment_type": "concurrence",
+        "word_count": 306,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Alito, J., concurring in judgment"
+      },
+      {
+        "segment_id": "11243461_seg2",
+        "author_name": "Thomas",
+        "segment_type": "dissent",
+        "word_count": 6173,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Thomas, J., dissenting"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243462,
+    "cluster_id": 10776875,
+    "n_segments": 3,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243462_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 5650,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      },
+      {
+        "segment_id": "11243462_seg1",
+        "author_name": "Sotomayor",
+        "segment_type": "unknown",
+        "word_count": 297,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": "Opinion of Sotomayor, J."
+      },
+      {
+        "segment_id": "11243462_seg2",
+        "author_name": "Gorsuch",
+        "segment_type": "concurrence",
+        "word_count": 1759,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., concurring in judgment"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243463,
+    "cluster_id": 10776876,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [
+      "No authored headers detected — single segment fallback"
+    ],
+    "segments": [
+      {
+        "segment_id": "11243463_seg0",
+        "author_name": "",
+        "segment_type": "unsegmented",
+        "word_count": 7076,
+        "confidence": "medium",
+        "is_per_curiam": false,
+        "header_text": ""
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243464,
+    "cluster_id": 10776877,
+    "n_segments": 2,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243464_seg0",
+        "author_name": "Court",
+        "segment_type": "majority",
+        "word_count": 2269,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "[Preamble]"
+      },
+      {
+        "segment_id": "11243464_seg1",
+        "author_name": "Gorsuch",
+        "segment_type": "concurrence",
+        "word_count": 525,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Gorsuch, J., concurring"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243465,
+    "cluster_id": 10776878,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243465_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 445,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam."
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243466,
+    "cluster_id": 10776879,
+    "n_segments": 1,
+    "coverage_ratio": 0.9772,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243466_seg0",
+        "author_name": "Jackson",
+        "segment_type": "unknown",
+        "word_count": 3948,
+        "confidence": "high",
+        "is_per_curiam": false,
+        "header_text": "Jackson, J., delivered the opinion for a unanimous Court."
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243467,
+    "cluster_id": 10776880,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243467_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 466,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam"
+      }
+    ]
+  },
+  {
+    "opinion_id": 11243468,
+    "cluster_id": 10776881,
+    "n_segments": 1,
+    "coverage_ratio": 1.0,
+    "warnings": [],
+    "segments": [
+      {
+        "segment_id": "11243468_seg0",
+        "author_name": "Per Curiam",
+        "segment_type": "per_curiam",
+        "word_count": 558,
+        "confidence": "high",
+        "is_per_curiam": true,
+        "header_text": "Per Curiam."
+      }
+    ]
+  }
+]

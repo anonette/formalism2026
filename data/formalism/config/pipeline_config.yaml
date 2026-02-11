@@ -1,0 +1,56 @@
+# Pipeline Configuration v2.1
+# Formalism Extraction Pipeline — Global Settings
+
+schema_version: "2.1"
+
+# --- LLM Settings ---
+model: "gpt-4o"
+temperature: 0
+response_format: "json_object"
+max_tokens: 800
+request_timeout_seconds: 60
+validate_json_schema: true
+
+# --- Stability ---
+double_run_validation: true
+
+# --- Rate Limiting & Retries ---
+max_retries: 3
+rate_limit_per_second: 5
+async_mode: true
+# Async applies at opinion level.
+# Double-run per block must remain sequential to ensure deterministic comparison.
+
+# --- Segmentation ---
+min_segment_words: 300
+segmentation_method_version: "1.0"
+
+# --- Jurisdiction ---
+jurisdiction: "US"
+language: "en"
+
+# --- Paths ---
+raw_opinions_dir: "data/raw_opinions"
+corpus_jsonl: "corpus.jsonl"
+clusters_cache_dir: "data/clusters"
+output_dir: "data/formalism"
+
+# --- Type Mapping (Frozen) ---
+type_mapping:
+  "010combined": "combined"
+  "020lead": "majority"
+  "030concurrence": "concurrence"
+  "040dissent": "dissent"
+  "050addendum": "addendum"
+
+# --- Governance ---
+# Model change requires:
+#   - Bump prompt_version
+#   - Bump schema_version
+#   - Log change in metadata_snapshot.json
+#   - Re-run golden set comparison
+#   - Persist new golden_set_report.json
+# Never mix models within a single dataset run.
+# No chain-of-thought. No recursive prompting. No autonomous agents.
+# Minor stochastic instability is expected even with deterministic settings;
+# double-run comparison handles this.

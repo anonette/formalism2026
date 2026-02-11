@@ -1,0 +1,31 @@
+# Ignore secrets
+ingestion/CL_TOKEN.py
+.env
+
+# Python cache / env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Build / output artifacts
+output/
+.coverage
+htmlcov/
+*.log
+
+# Local data not shared
+data/raw_opinions/
+data/texts/
+
+# OS files
+.DS_Store
+Thumbs.db

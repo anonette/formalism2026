@@ -1,0 +1,19 @@
+# First-person reflection patterns
+# Used for mechanical extraction of first_person_reflection variable
+# Case-insensitive matching applied
+I think
+I believe
+in my view
+in my opinion
+I would
+I am convinced
+I am persuaded
+I conclude
+I respectfully
+I dissent
+I concur
+it seems to me
+as I see it
+I cannot agree
+I must respectfully
+in my judgment

@@ -1,0 +1,743 @@
+# Label Schema v3.0
+# Two-layer Formalism Extraction Pipeline
+# Based on Michal's 2016 Formalism Codebook
+#
+# LAYER 1 — Formalism Core Index (14 scored variables, 5 tenets)
+#   These variables are validated, stable, and contribute to tenet scores.
+#   T1: Legal Autonomy — Law as a self-contained, rule-bound system
+#   T2: Textual Determinacy — Rules have determinate meaning that compels outcomes
+#   T3: Judicial Impersonality — Neutrality, no personal views in reasoning
+#   T4: Institutional Restraint — Deference to coordinate branches
+#   T5: Doctrine over Consequences — Outcomes follow from law, not policy goals
+#
+# LAYER 2 — Experimental Extension (15 ordinal + 3 categorical)
+#   These variables are COLLECTED but EXCLUDED from tenet scoring.
+#   They measure rhetorical style, epistemology, relational framing, and metadata.
+#   Require validation (factor analysis, stability, redundancy) before integration.
+#   T6: Relational vs. Individual — experimental tenet (not scored)
+#
+# METHODOLOGY NOTE:
+#   Layer 2 variables are theoretically interesting but risk conflating
+#   expressive style with jurisprudential method. E.g., a textualist can
+#   write poetically. Only integrate after construct validation.
+#
+# Strength scale:
+#   0 = absent (no signal)
+#   1 = present with substantive signal (not incidental or formulaic)
+#   2 = strong/explicit (central to reasoning)
+#
+# IMPORTANT: Level 1 requires substantive engagement, not mere mention.
+#            Incidental or formulaic references should be coded 0.
+#
+# Direction:
+#   +1 = presence indicates FORMALIST reasoning
+#   -1 = presence indicates ANTI-FORMALIST reasoning
+#    0 = structural indicator (not scored directly in tenet aggregation)
+#
+# Aggregation roles:
+#   score        = included in tenet score computation (default)
+#   gate         = structural indicator; enables other variables but not scored directly
+#   experimental = collected but excluded from tenet scoring (Layer 2)
+#   metadata     = categorical metadata; excluded from scoring
+#
+# Aggregation assumptions:
+#   Ordinal values (0, 1, 2) are treated as interval scale for aggregation.
+#   Equal spacing is assumed between 0–1 and 1–2. This is a standard pragmatic
+#   assumption for Likert-type scales but should be noted in methodology.
+
+schema_version: "3.0"
+
+tenets:
+  T1_legal_autonomy:
+    label: "Legal Autonomy"
+    description: "Law as a self-contained, rule-bound system separate from politics and policy"
+    variables: [legal_intro, policy_intro, ideological_intro, extra_legal_research]
+    experimental_variables: [facts_in_intro, jurisdiction_intro, cultural_references, interdisciplinary_differences]
+
+  T2_textual_determinacy:
+    label: "Textual Determinacy"
+    description: "Rules have determinate meaning; interpretation is constrained, not open-ended"
+    variables: [balancing, statutory_purpose, principles_invoked]
+    experimental_variables: [facts_previous_instance, legal_vs_factual_truth]
+
+  T3_judicial_impersonality:
+    label: "Judicial Impersonality"
+    description: >
+      Judges apply law neutrally without injecting personal views or acknowledging interpretive choice.
+      NOTE: This tenet conflates two related but distinct concepts: (a) impersonal voice and
+      (b) denial of discretion. Acknowledging difficulty could signal epistemic humility rather
+      than anti-formalism per se. This is a defensible theoretical commitment but requires
+      transparency in interpretation.
+    variables: [first_person_reflection, discretion_acknowledged, difficulty_acknowledged]
+    experimental_variables: [personal_experience, slang_idioms, poetic_style, facts_feelings]
+
+  T4_institutional_restraint:
+    label: "Institutional Restraint"
+    description: "Deference to coordinate branches and reluctance to intervene"
+    variables: [intervention_issue, authority_to_intervene]
+    notes: >
+      intervention_issue is a gate variable (direction=0). Tenet score is computed from
+      authority_to_intervene only, conditional on intervention_issue=1.
+
+  T5_doctrine_over_consequences:
+    label: "Doctrine over Consequences"
+    description: >
+      Outcomes follow from legal doctrine, not policy goals or practical effects.
+      NOTE: innovation_claim coding: Routine doctrinal clarification that follows
+      precedent = 0 (formalist). Level 1 = genuine extension beyond routine application
+      (anti-formalist). Level 2 = explicit overruling or major change (strongly anti-formalist).
+      Both Level 1 and Level 2 count as anti-formalist; they differ only in degree.
+    variables: [innovation_claim, implementation_concern]
+    experimental_variables: [forwarded_for_implementation, overcoming_implementation]
+
+  T6_relational:
+    label: "Relational vs. Individual"
+    experimental: true  # entire tenet is experimental — not included in formalism_overall
+    description: >
+      Whether the opinion frames legal issues in terms of relationships between
+      parties and community context (anti-formalist) or atomistic individual
+      rights (formalist). EXPERIMENTAL: requires construct validation before
+      integration into the core index.
+    variables: []  # no scored variables
+    experimental_variables: [relational_perspective, individual_rights, community_reference]
+
+variables:
+  # --- Block A: Introductory Framing (intro_text only) ---
+  - name: legal_intro
+    block: A_framing
+    tenet: T1_legal_autonomy
+    direction: +1  # presence = formalist
+    scope: intro
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion introduces the case primarily as a legal question
+      rather than as a policy or ideological issue.
+    values: [0, 1, 2]
+    labels:
+      0: "Does not open with a legal question"
+      1: "Opens with a legal question (moderate framing)"
+      2: "Strong legal framing — technical procedural/doctrinal focus"
+
+  - name: policy_intro
+    block: A_framing
+    tenet: T1_legal_autonomy
+    direction: -1  # presence = anti-formalist
+    scope: intro
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion introduces the case primarily as a policy problem
+      rather than as a legal question.
+    values: [0, 1, 2]
+    labels:
+      0: "Not framed as a policy problem"
+      1: "Some policy framing in intro"
+      2: "Strongly framed as a policy problem requiring pragmatic resolution"
+
+  - name: ideological_intro
+    block: A_framing
+    tenet: T1_legal_autonomy
+    direction: -1  # presence = anti-formalist
+    scope: intro
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion introduces the case as an ideological, moral,
+      or value-based conflict.
+    values: [0, 1, 2]
+    labels:
+      0: "Not framed as ideological/value conflict"
+      1: "Some moral or value language in intro"
+      2: "Strongly framed as ideological or moral conflict"
+
+  - name: facts_in_intro
+    block: A_framing
+    tenet: T1_legal_autonomy
+    direction: -1  # presence = anti-formalist (facts-first = empirical grounding)
+    scope: intro
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion opens by presenting factual circumstances of the
+      case rather than a legal question. Opening with facts indicates the
+      judge grounds the case in real-world context rather than abstract
+      legal categories.
+    values: [0, 1, 2]
+    labels:
+      0: "Does not open with a factual narrative"
+      1: "Opens with some factual background before reaching the legal question"
+      2: "Strongly facts-first — extended factual narrative dominates the introduction"
+
+  - name: jurisdiction_intro
+    block: A_framing
+    tenet: T1_legal_autonomy
+    direction: +1  # presence = formalist (jurisdiction = formal authority)
+    scope: intro
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion opens by establishing jurisdictional authority or
+      procedural posture. Opening with jurisdiction indicates formal
+      legal-institutional framing.
+    values: [0, 1, 2]
+    labels:
+      0: "Does not open with jurisdiction or procedural posture"
+      1: "Opens with some jurisdictional or procedural framing"
+      2: "Strongly jurisdictional — detailed procedural history or authority statement"
+
+  # --- Block B: Autonomy and Extra-Legal Sources (full_text) ---
+  - name: extra_legal_research
+    block: B_autonomy
+    tenet: T1_legal_autonomy
+    direction: -1  # presence = anti-formalist
+    scope: full
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion substantively relies on non-legal disciplines
+      such as economics, sociology, psychology, statistics, or other
+      empirical research. Level 1 requires substantive engagement, not
+      incidental mention.
+    values: [0, 1, 2]
+    labels:
+      0: "No substantive reliance on non-legal disciplines"
+      1: "Substantive reference to empirical/social science that informs reasoning"
+      2: "Reasoning centrally grounded in extra-legal disciplines (data, studies, findings)"
+
+  - name: cultural_references
+    block: B_autonomy
+    tenet: T1_legal_autonomy
+    direction: -1  # presence = anti-formalist (extra-legal cultural sources)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion references common knowledge, cultural understandings,
+      literature, art, or popular culture to support its reasoning. References
+      to shared social knowledge beyond legal sources.
+    values: [0, 1, 2]
+    labels:
+      0: "No cultural or common-knowledge references"
+      1: "Some reference to cultural understanding or popular knowledge"
+      2: "Reasoning substantially draws on cultural, literary, or popular references"
+
+  - name: interdisciplinary_differences
+    block: B_autonomy
+    tenet: T1_legal_autonomy
+    direction: -1  # presence = anti-formalist (acknowledging law ≠ science)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion discusses differences between scientific/empirical
+      assessments and legal analysis — e.g., how legal standards diverge from
+      scientific findings, or how legal proof differs from empirical evidence.
+    values: [0, 1, 2]
+    labels:
+      0: "No discussion of science-law divergence"
+      1: "Some acknowledgment of differences between scientific and legal assessments"
+      2: "Substantive discussion of how legal analysis diverges from empirical/scientific findings"
+
+  # --- Block C: Policy and Principles (full_text) ---
+  - name: balancing
+    block: C_policy
+    tenet: T2_textual_determinacy
+    direction: -1  # presence = anti-formalist (balancing implies indeterminacy)
+    scope: full
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion explicitly engages in balancing competing legal
+      principles, rights, or interests. Level 1 requires substantive
+      weighing, not mere acknowledgment of competing considerations.
+    values: [0, 1, 2]
+    labels:
+      0: "No explicit balancing of principles or rights"
+      1: "Substantive weighing of competing considerations that affects outcome"
+      2: "Explicit multi-factor balancing test or structured cost-benefit analysis"
+
+  - name: statutory_purpose
+    block: C_policy
+    tenet: T2_textual_determinacy
+    direction: -1  # presence = anti-formalist (purposivism vs textualism)
+    scope: full
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether statutory interpretation is grounded primarily in the
+      legislature's purpose or underlying aims. Level 1 requires substantive
+      reliance on purpose, not incidental mention of legislative history.
+    values: [0, 1, 2]
+    labels:
+      0: "No purposive statutory reasoning"
+      1: "Substantive reference to legislative intent that influences interpretation"
+      2: "Interpretation explicitly driven by purpose over plain text"
+
+  - name: principles_invoked
+    block: C_policy
+    tenet: T2_textual_determinacy
+    direction: -1  # presence = anti-formalist (abstract principles beyond text)
+    scope: full
+    type: ordinal
+    method: llm
+    pre_filter: dictionary
+    nullable: true
+    description: >
+      Whether the opinion explicitly invokes abstract legal principles
+      such as equality, liberty, dignity, proportionality, or justice.
+      Level 1 requires substantive invocation, not mere citation of principle.
+    values: [0, 1, 2]
+    labels:
+      0: "No substantive invocation of abstract legal principles"
+      1: "Substantive reference to abstract principle that shapes reasoning"
+      2: "Reasoning centrally grounded in abstract principles (equality, dignity, fairness)"
+
+  # --- Block D: Impersonality (full_text) ---
+  - name: first_person_reflection
+    block: D_impersonality
+    tenet: T3_judicial_impersonality
+    direction: -1  # presence = anti-formalist
+    scope: full
+    type: ordinal
+    method: mechanical
+    description: >
+      Whether the opinion contains explicit subjective markers indicating personal
+      judicial opinion. EXCLUDES generic judicial "we" (e.g., "we hold", "we conclude",
+      "this Court finds"). Only counts reflective statements expressing personal view.
+    values: [0, 1, 2]
+    labels:
+      0: "No subjective markers (generic 'we hold' does not count)"
+      1: "Subjective markers present (I think, in my view, I would, I believe)"
+      2: "Extended personal reasoning or explicit disagreement with colleagues"
+
+  # --- Block E: Judicial Discretion (full_text) ---
+  - name: discretion_acknowledged
+    block: E_discretion
+    tenet: T3_judicial_impersonality
+    direction: -1  # presence = anti-formalist (formalists deny discretion)
+    scope: full
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion presents the decision as involving judicial
+      discretion or interpretive choice rather than legal necessity.
+      Level 1 requires substantive acknowledgment of choice, not merely
+      discussing alternative arguments.
+    values: [0, 1, 2]
+    labels:
+      0: "Decision presented as legally compelled"
+      1: "Substantive acknowledgment of interpretive choice or indeterminacy"
+      2: "Explicit acknowledgment of judicial discretion or policy judgment"
+
+  - name: difficulty_acknowledged
+    block: E_discretion
+    tenet: T3_judicial_impersonality
+    direction: -1  # presence = anti-formalist (formalists claim law is clear)
+    scope: full
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion explicitly characterizes the case as difficult,
+      complex, or hard to resolve. Level 1 requires substantive engagement
+      with difficulty, not mere complexity of facts.
+    values: [0, 1, 2]
+    labels:
+      0: "No mention of interpretive difficulty"
+      1: "Substantive acknowledgment of legal complexity or close question"
+      2: "Explicit characterization as difficult, close, or hard case"
+
+  # --- Block F: Institutional Boundaries (full_text) ---
+  - name: intervention_issue
+    block: F_institutional
+    tenet: T4_institutional_restraint
+    direction: 0  # structural gate — not scored directly in tenet aggregation
+    aggregation_role: gate  # enables authority_to_intervene but not scored
+    scope: full
+    type: binary
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion discusses whether the Court should intervene in
+      another branch of government or institution.
+    values: [0, 1]
+    labels:
+      0: "No institutional intervention issue raised"
+      1: "Court discusses intervening in another branch or institution"
+
+  - name: authority_to_intervene
+    block: F_institutional
+    tenet: T4_institutional_restraint
+    direction: custom  # uses custom T4 scoring: Level 0→0, Level 1→+0.5, Level 2→-1.0
+    scope: full
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      When intervention is at issue, whether the Court acknowledges
+      authority to intervene and whether it exercises that authority.
+      CUSTOM SCORING: Level 1 (restraint) = +0.5 (formalist); Level 2 (activism) = -1.0 (anti-formalist)
+    values: [0, 1, 2]
+    validation:
+      allowed_values: [0, 1, 2]
+      requires:
+        intervention_issue: 1
+    labels:
+      0: "No authority to intervene discussed"
+      1: "Authority acknowledged but intervention declined (restraint) → +0.5 (formalist)"
+      2: "Authority acknowledged and intervention exercised (activism) → -1.0 (anti-formalist)"
+
+  # --- Block G: Rationalism and Innovation (full_text) ---
+  - name: innovation_claim
+    block: G_rationalism
+    tenet: T5_doctrine_over_consequences
+    direction: -1  # presence = anti-formalist (formalists follow precedent)
+    scope: full
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion departs from or modifies existing doctrine.
+      Level 1 requires genuine doctrinal extension beyond routine application.
+      Routine doctrinal clarification that follows precedent = 0.
+      Both Level 1 and Level 2 are anti-formalist; they differ in degree.
+    values: [0, 1, 2]
+    labels:
+      0: "No doctrinal innovation (routine application or clarification of precedent)"
+      1: "Substantive doctrinal extension or modification (beyond routine application)"
+      2: "Explicit overruling, departure from precedent, or major doctrinal change"
+
+  # --- Block H: Law in Action (full_text) ---
+  - name: implementation_concern
+    block: H_implementation
+    tenet: T5_doctrine_over_consequences
+    direction: -1  # presence = anti-formalist (formalists focus on law, not consequences)
+    scope: full
+    type: ordinal
+    method: llm
+    nullable: true
+    description: >
+      Whether the opinion discusses practical difficulties of implementing
+      the decision or real-world execution concerns. Level 1 requires
+      substantive engagement with practical consequences, not incidental mention.
+    values: [0, 1, 2]
+    labels:
+      0: "No discussion of implementation difficulty"
+      1: "Substantive mention of practical consequences that informs reasoning"
+      2: "Reasoning centrally concerned with real-world implementation problems"
+
+  - name: forwarded_for_implementation
+    block: H_implementation
+    tenet: T5_doctrine_over_consequences
+    direction: -1  # presence = anti-formalist
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion directs or recommends that the decision be
+      forwarded to another body for implementation, or instructs a lower
+      court or agency on how to execute the ruling.
+    values: [0, 1, 2]
+    labels:
+      0: "No forwarding or implementation directives"
+      1: "Some direction to lower court or agency on implementation"
+      2: "Detailed implementation directives or remand with specific instructions"
+
+  - name: overcoming_implementation
+    block: H_implementation
+    tenet: T5_doctrine_over_consequences
+    direction: -1  # presence = anti-formalist
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion explicitly discusses overcoming practical barriers
+      to implementing its holding. Includes discussion of transition costs,
+      workability concerns, or how to manage doctrinal change in practice.
+    values: [0, 1, 2]
+    labels:
+      0: "No discussion of overcoming implementation barriers"
+      1: "Some acknowledgment of practical barriers and how to address them"
+      2: "Detailed discussion of how to overcome implementation challenges"
+
+  # --- Block I: Professional Rhetoric (full_text) ---
+  - name: personal_experience
+    block: I_rhetoric
+    tenet: T3_judicial_impersonality
+    direction: -1  # presence = anti-formalist
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion draws on the judge's personal life experience,
+      anecdotes, or personal knowledge outside the legal record. Distinct
+      from first_person_reflection (mechanical) — this captures substantive
+      personal experience content, not just first-person markers.
+    values: [0, 1, 2]
+    labels:
+      0: "No personal experience referenced"
+      1: "Some reference to personal knowledge or life experience"
+      2: "Significant reliance on personal anecdotes or experiential knowledge"
+
+  - name: slang_idioms
+    block: I_rhetoric
+    tenet: T3_judicial_impersonality
+    direction: -1  # presence = anti-formalist (informal language)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion uses slang, colloquialisms, popular idioms, or
+      informal language not typical of formal legal writing. Indicates
+      departure from standard professional legal rhetoric.
+    values: [0, 1, 2]
+    labels:
+      0: "No slang, idioms, or informal language"
+      1: "Some colloquial or informal expressions"
+      2: "Significant use of slang, idioms, or informal rhetoric"
+
+  - name: poetic_style
+    block: I_rhetoric
+    tenet: T3_judicial_impersonality
+    direction: -1  # presence = anti-formalist (stylistically divergent)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion exhibits stylistically divergent, literary, or
+      poetic writing that departs from standard legal prose. Includes
+      metaphor, rhetorical flourish, narrative storytelling, or literary voice.
+    values: [0, 1, 2]
+    labels:
+      0: "Standard legal prose style"
+      1: "Some literary or rhetorical flourishes"
+      2: "Strongly literary, poetic, or narratively stylized writing"
+
+  - name: facts_feelings
+    block: I_rhetoric
+    tenet: T3_judicial_impersonality
+    direction: -1  # presence = anti-formalist (empathetic engagement)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion describes the feelings, emotions, or subjective
+      experiences of the parties when presenting the facts of the case.
+      Indicates empathetic or humanizing engagement with the factual record.
+    values: [0, 1, 2]
+    labels:
+      0: "No description of parties' feelings or emotions"
+      1: "Some reference to parties' emotional state or subjective experience"
+      2: "Significant engagement with parties' feelings, suffering, or lived experience"
+
+  # --- Block J: Facts and Norms (full_text) ---
+  - name: facts_previous_instance
+    block: J_facts_norms
+    tenet: T2_textual_determinacy
+    direction: -1  # presence = anti-formalist (going beyond current text)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion references or relies on facts from previous
+      instances of the case (e.g., lower court findings, prior proceedings)
+      beyond what is strictly necessary for the legal holding. Indicates
+      engagement with broader factual context beyond the legal question.
+    values: [0, 1, 2]
+    labels:
+      0: "No reference to facts from prior proceedings beyond minimal recitation"
+      1: "Some substantive reliance on facts from prior proceedings"
+      2: "Significant engagement with factual findings from lower courts or prior proceedings"
+
+  - name: legal_vs_factual_truth
+    block: J_facts_norms
+    tenet: T2_textual_determinacy
+    direction: -1  # presence = anti-formalist (acknowledging gap between law and reality)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion explicitly distinguishes between legal truth
+      (what the law deems established) and factual truth (what actually
+      happened). Indicates awareness that legal determinations may diverge
+      from empirical reality.
+    values: [0, 1, 2]
+    labels:
+      0: "No distinction drawn between legal and factual truth"
+      1: "Some acknowledgment of divergence between legal standards and factual reality"
+      2: "Explicit discussion of how legal truth differs from factual or empirical truth"
+
+  # --- Block K: Relational Perspective (full_text) ---
+  - name: relational_perspective
+    block: K_relational
+    tenet: T6_relational
+    direction: -1  # presence = anti-formalist (relational vs atomistic)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion frames the legal issue in terms of the relationship
+      between the parties rather than abstract rights and duties. A relational
+      perspective emphasizes context, connection, and ongoing relationships.
+    values: [0, 1, 2]
+    labels:
+      0: "No relational framing — parties treated as abstract legal actors"
+      1: "Some attention to the relationship between parties"
+      2: "Significant relational framing — reasoning shaped by parties' relationship context"
+
+  - name: individual_rights
+    block: K_relational
+    tenet: T6_relational
+    direction: +1  # presence = formalist (atomistic individual rights view)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion frames the legal issue primarily in terms of
+      individual rights, entitlements, or duties. An individualist/atomistic
+      perspective treats parties as isolated rights-holders.
+    values: [0, 1, 2]
+    labels:
+      0: "No significant individual-rights framing"
+      1: "Some framing in terms of individual rights or entitlements"
+      2: "Reasoning strongly grounded in individual rights analysis"
+
+  - name: community_reference
+    block: K_relational
+    tenet: T6_relational
+    direction: -1  # presence = anti-formalist (communitarian perspective)
+    scope: full
+    type: ordinal
+    method: llm
+    experimental: true
+    aggregation_role: experimental
+    nullable: true
+    description: >
+      Whether the opinion references community interests, social context, or
+      the broader social impact of the decision. Indicates a communitarian
+      rather than individualist perspective.
+    values: [0, 1, 2]
+    labels:
+      0: "No reference to community or social context"
+      1: "Some reference to community interests or social impact"
+      2: "Reasoning significantly shaped by community/social considerations"
+
+  # --- Block L: Case Metadata (classified via LLM) ---
+  - name: outcome_of_decision
+    block: L_metadata
+    tenet: none
+    direction: 0  # metadata — not a formalism indicator
+    aggregation_role: metadata
+    scope: full
+    type: categorical
+    method: llm
+    nullable: true
+    description: >
+      The outcome of the case — whether the appeal/petition was accepted,
+      rejected, partially accepted, or other disposition.
+    values: [accepted, rejected, partial, other]
+    labels:
+      accepted: "Appeal/petition granted or reversed in favor of petitioner"
+      rejected: "Appeal/petition denied or affirmed against petitioner"
+      partial: "Partially granted, remanded, or mixed outcome"
+      other: "Other disposition (dismissed, vacated, etc.)"
+
+  - name: field_of_law
+    block: L_metadata
+    tenet: none
+    direction: 0  # metadata — not a formalism indicator
+    aggregation_role: metadata
+    scope: full
+    type: categorical
+    method: llm
+    nullable: true
+    description: >
+      The primary field of law addressed in the opinion.
+    values: [constitutional, criminal, civil_rights, administrative, labor, tax, property, contract, tort, corporate, family, immigration, environmental, other]
+    labels:
+      constitutional: "Constitutional law"
+      criminal: "Criminal law and procedure"
+      civil_rights: "Civil rights and discrimination"
+      administrative: "Administrative and regulatory law"
+      labor: "Labor and employment law"
+      tax: "Tax law"
+      property: "Property law"
+      contract: "Contract law"
+      tort: "Tort and personal injury"
+      corporate: "Corporate and securities law"
+      family: "Family law"
+      immigration: "Immigration law"
+      environmental: "Environmental law"
+      other: "Other field"
+
+  - name: institution_of_intervention
+    block: L_metadata
+    tenet: none
+    direction: 0  # metadata — informational sub-type
+    aggregation_role: metadata
+    scope: full
+    type: categorical
+    method: llm
+    nullable: true
+    description: >
+      When institutional intervention is discussed, which branch or institution
+      is the target of intervention or deference. Only relevant when
+      intervention_issue = 1.
+    values: [none, executive, legislative, judicial, agency, state]
+    labels:
+      none: "No institutional intervention discussed"
+      executive: "Executive branch (President, federal agencies as executive)"
+      legislative: "Legislature (Congress, state legislature)"
+      judicial: "Other courts (lower courts, state courts)"
+      agency: "Administrative agency (as independent body)"
+      state: "State government (federalism context)"

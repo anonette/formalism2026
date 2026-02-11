@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "segment_id": "11243457_seg2",
+    "block": "policy_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 24948,
+    "completion_tokens": 56,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:33:43.748159+00:00"
+  },
+  "raw_content": "{\"balancing\": 0, \"statutory_purpose\": 0, \"principles_invoked\": 0, \"extra_legal_research\": 0, \"cultural_references\": 0, \"interdisciplinary_differences\": 0}",
+  "parsed": {
+    "balancing": 0,
+    "statutory_purpose": 0,
+    "principles_invoked": 0,
+    "extra_legal_research": 0,
+    "cultural_references": 0,
+    "interdisciplinary_differences": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "segment_id": "11243453_seg0",
+    "block": "discretion_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 10715,
+    "completion_tokens": 61,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:32:58.312027+00:00"
+  },
+  "raw_content": "{\n  \"discretion_acknowledged\": 2,\n  \"difficulty_acknowledged\": 1,\n  \"innovation_claim\": 2,\n  \"implementation_concern\": 2,\n  \"forwarded_for_implementation\": 0,\n  \"overcoming_implementation\": 0\n}",
+  "parsed": {
+    "discretion_acknowledged": 2,
+    "difficulty_acknowledged": 1,
+    "innovation_claim": 2,
+    "implementation_concern": 2,
+    "forwarded_for_implementation": 0,
+    "overcoming_implementation": 0
+  }
+}

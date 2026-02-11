@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11124829_seg4",
+    "block": "metadata_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 1257,
+    "completion_tokens": 28,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:16:32.205343+00:00"
+  },
+  "raw_content": "{\"outcome_of_decision\": \"partial\", \"field_of_law\": \"contract\", \"institution_of_intervention\": \"agency\"}",
+  "parsed": {
+    "outcome_of_decision": "partial",
+    "field_of_law": "contract",
+    "institution_of_intervention": "agency"
+  }
+}

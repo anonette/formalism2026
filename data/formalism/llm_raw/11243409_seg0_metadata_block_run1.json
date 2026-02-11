@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11243409_seg0",
+    "block": "metadata_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 14634,
+    "completion_tokens": 30,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:24:09.576736+00:00"
+  },
+  "raw_content": "{\"outcome_of_decision\": \"rejected\", \"field_of_law\": \"administrative\", \"institution_of_intervention\": \"state\"}",
+  "parsed": {
+    "outcome_of_decision": "rejected",
+    "field_of_law": "administrative",
+    "institution_of_intervention": "state"
+  }
+}

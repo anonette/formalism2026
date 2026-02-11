@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11243444_seg1",
+    "block": "relational_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 873,
+    "completion_tokens": 25,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:31:06.605557+00:00"
+  },
+  "raw_content": "{\"relational_perspective\": 0, \"individual_rights\": 2, \"community_reference\": 0}",
+  "parsed": {
+    "relational_perspective": 0,
+    "individual_rights": 2,
+    "community_reference": 0
+  }
+}

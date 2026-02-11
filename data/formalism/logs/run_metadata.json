@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-02-11T20:51:40.587710+00:00",
+  "schema_version": "3.0",
+  "prompt_version": "3.1",
+  "model": "gpt-4o",
+  "temperature": 0,
+  "seed": null,
+  "double_run_validation": true,
+  "git_commit": null,
+  "n_opinions": 100,
+  "n_segments": 239,
+  "duration_seconds": 5.01,
+  "total_tokens": 0,
+  "dry_run": false,
+  "limit": null,
+  "skip_enrichment": false
+}

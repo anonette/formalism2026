@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11243340_seg2",
+    "block": "metadata_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 7259,
+    "completion_tokens": 30,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:21:24.353206+00:00"
+  },
+  "raw_content": "{\"outcome_of_decision\": \"accepted\", \"field_of_law\": \"civil_rights\", \"institution_of_intervention\": \"state\"}",
+  "parsed": {
+    "outcome_of_decision": "accepted",
+    "field_of_law": "civil_rights",
+    "institution_of_intervention": "state"
+  }
+}

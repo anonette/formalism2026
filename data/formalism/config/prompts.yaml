@@ -1,0 +1,396 @@
+# Prompts Configuration v3.1
+# Formalism Extraction Pipeline — LLM Prompt Templates
+#
+# Rules:
+#   - Variable ordering within each block is FROZEN. Do not shuffle.
+#   - System message is FROZEN and versioned.
+#   - Each block uses a wrapper prompt with inline definitions.
+#   - All responses must be JSON only. No explanations. No commentary.
+#
+# Strength scale:
+#   0 = absent (no signal)
+#   1 = substantive signal (shapes reasoning, not incidental)
+#   2 = strong/central (key to the opinion's argument)
+#
+# IMPORTANT: Level 1 requires SUBSTANTIVE engagement that affects reasoning.
+#            Incidental or passing mentions should be coded 0.
+
+prompt_version: "3.1"
+
+# --- Frozen System Message (shared across all blocks) ---
+system_message: >
+  You are a legal coding assistant classifying judicial opinions according to a predefined
+  jurisprudential coding scheme. Return only valid JSON. Do not explain. Do not add commentary.
+
+# --- Block Definitions ---
+blocks:
+  intro_block:
+    scope: intro_text
+    expected_keys:
+      - legal_intro
+      - policy_intro
+      - ideological_intro
+      - facts_in_intro
+      - jurisdiction_intro
+    user_template: |
+      Classify the following judicial opinion introduction on five dimensions.
+      Evaluate each dimension independently.
+
+      Return exactly one JSON object containing only the listed keys.
+      All values must be integers (0, 1, or 2), not strings.
+      Do not include additional keys or explanations.
+
+      Scale:
+        0 = absent (no signal)
+        1 = substantive signal (shapes reasoning, not incidental)
+        2 = strong/central (dominant framing)
+
+      IMPORTANT: Level 1 requires substantive engagement. Incidental mentions = 0.
+
+      - "legal_intro":
+          0 = Does not open with a legal question
+          1 = Opens with substantive legal question that frames the case
+          2 = Strong legal framing — technical procedural/doctrinal focus throughout intro
+      - "policy_intro":
+          0 = Not framed as a policy problem
+          1 = Substantive policy framing that shapes how issue is presented
+          2 = Heavily framed as policy problem — intro dominated by policy language or consequences
+      - "ideological_intro":
+          0 = Not framed as ideological/value conflict
+          1 = Substantive moral or value language that frames the issue
+          2 = Heavily framed as ideological/moral conflict — values dominate the introduction's framing
+      - "facts_in_intro":
+          0 = Does not open with a factual narrative
+          1 = Opens with some factual background before reaching the legal question
+          2 = Strongly facts-first — extended factual narrative dominates the introduction
+      - "jurisdiction_intro":
+          0 = Does not open with jurisdiction or procedural posture
+          1 = Opens with some jurisdictional or procedural framing
+          2 = Strongly jurisdictional — detailed procedural history or authority statement
+
+      Example output:
+      {{"legal_intro": 2, "policy_intro": 0, "ideological_intro": 0, "facts_in_intro": 0, "jurisdiction_intro": 1}}
+
+      BEGIN TEXT
+      {text}
+      END TEXT
+
+  policy_block:
+    scope: cleaned_text
+    expected_keys:
+      - balancing
+      - statutory_purpose
+      - principles_invoked
+      - extra_legal_research
+      - cultural_references
+      - interdisciplinary_differences
+    user_template: |
+      Classify the following judicial opinion on six dimensions.
+      Evaluate each dimension independently.
+
+      Return exactly one JSON object containing only the listed keys.
+      All values must be integers (0, 1, or 2), not strings.
+      Do not include additional keys or explanations.
+
+      Scale:
+        0 = absent (no signal)
+        1 = substantive signal (shapes reasoning, not incidental)
+        2 = strong/central (key to the argument)
+
+      IMPORTANT: Level 1 requires substantive engagement that affects reasoning.
+                 Incidental or passing mentions should be coded 0.
+
+      - "balancing":
+          0 = No explicit balancing of principles or rights
+          1 = Substantive weighing of competing considerations that affects outcome
+          2 = Explicit balancing test, multi-factor analysis, or structured weighing framework
+              (includes any named test: intermediate scrutiny, Chevron, etc.)
+      - "statutory_purpose":
+          0 = No purposive statutory reasoning
+          1 = Substantive reference to legislative intent that influences interpretation
+          2 = Interpretation heavily driven by purpose/intent OR plain text explicitly subordinated to spirit
+      - "principles_invoked":
+          0 = No substantive invocation of abstract legal principles
+          1 = Substantive reference to abstract principle that shapes reasoning
+          2 = Reasoning significantly grounded in abstract principles (equality, dignity, fairness, liberty)
+          Dictionary matches found in text: {dictionary_matches}
+      - "extra_legal_research":
+          0 = No substantive reliance on non-legal disciplines
+          1 = Substantive reference to empirical/social science that informs reasoning
+          2 = Reasoning significantly relies on extra-legal evidence OR multiple citations to non-legal sources
+              (includes legislative history with empirical data, amicus briefs, social science, statistics)
+      - "cultural_references":
+          0 = No cultural or common-knowledge references beyond legal sources
+          1 = Some reference to cultural understanding, popular knowledge, literature, or art
+          2 = Reasoning substantially draws on cultural, literary, or popular references
+      - "interdisciplinary_differences":
+          0 = No discussion of science-law divergence
+          1 = Some acknowledgment of differences between scientific and legal assessments
+          2 = Substantive discussion of how legal analysis diverges from empirical/scientific findings
+
+      Example output:
+      {{"balancing": 1, "statutory_purpose": 0, "principles_invoked": 2, "extra_legal_research": 0, "cultural_references": 0, "interdisciplinary_differences": 0}}
+
+      BEGIN TEXT
+      {text}
+      END TEXT
+
+  discretion_block:
+    scope: cleaned_text
+    expected_keys:
+      - discretion_acknowledged
+      - difficulty_acknowledged
+      - innovation_claim
+      - implementation_concern
+      - forwarded_for_implementation
+      - overcoming_implementation
+    user_template: |
+      Classify the following judicial opinion on six dimensions.
+      Evaluate each dimension independently.
+
+      Return exactly one JSON object containing only the listed keys.
+      All values must be integers (0, 1, or 2), not strings.
+      Do not include additional keys or explanations.
+
+      Scale:
+        0 = absent (no signal)
+        1 = substantive signal (shapes reasoning, not incidental)
+        2 = strong/central (key to the argument)
+
+      IMPORTANT: Level 1 requires substantive engagement that affects reasoning.
+                 Incidental or passing mentions should be coded 0.
+
+      - "discretion_acknowledged":
+          0 = Decision presented as legally compelled
+          1 = Substantive acknowledgment of interpretive choice or indeterminacy
+          2 = Explicit acknowledgment of judicial discretion or policy judgment
+      - "difficulty_acknowledged":
+          0 = No mention of interpretive difficulty
+          1 = Substantive acknowledgment of legal complexity or close question
+          2 = Explicit characterization as difficult, close, or hard case
+      - "innovation_claim":
+          0 = No doctrinal innovation (routine application or clarification of precedent)
+          1 = Substantive doctrinal extension or modification (beyond routine application)
+          2 = Overruling, departure from precedent, or significant doctrinal change
+              (includes: new test creation, synthesis of previously separate doctrines)
+          NOTE: Routine clarification that follows precedent = 0. Level 1 requires genuine extension.
+      - "implementation_concern":
+          0 = No discussion of implementation difficulty
+          1 = Substantive mention of practical consequences that informs reasoning
+          2 = Reasoning significantly shaped by real-world implementation, workability, or practical effects
+              (includes: administrability concerns, line-drawing problems, floodgate arguments)
+      - "forwarded_for_implementation":
+          0 = No forwarding or implementation directives
+          1 = Some direction to lower court or agency on implementation
+          2 = Detailed implementation directives or remand with specific instructions
+      - "overcoming_implementation":
+          0 = No discussion of overcoming implementation barriers
+          1 = Some acknowledgment of practical barriers and how to address them
+          2 = Detailed discussion of how to overcome implementation challenges
+
+      Example output:
+      {{"discretion_acknowledged": 1, "difficulty_acknowledged": 0, "innovation_claim": 0, "implementation_concern": 2, "forwarded_for_implementation": 0, "overcoming_implementation": 0}}
+
+      BEGIN TEXT
+      {text}
+      END TEXT
+
+  institutional_block:
+    scope: cleaned_text
+    expected_keys:
+      - intervention_issue
+      - authority_to_intervene
+    user_template: |
+      Classify the following judicial opinion on two dimensions.
+      Evaluate each dimension independently.
+
+      Return exactly one JSON object containing only the listed keys.
+      All values must be integers (0, 1, or 2) as defined below.
+      Do not include additional keys or explanations.
+
+      - "intervention_issue": integer
+          0 = No discussion of whether the Court should constrain, override, or defer to
+              another branch of government or institution. Routine procedural matters,
+              standard of review statements, or citation of agency regulations do NOT
+              qualify - there must be substantive discussion of institutional boundaries.
+          1 = The opinion substantively discusses whether the Court should intervene in,
+              defer to, or constrain another branch (executive, legislative, agency, state)
+              or institution. Look for: separation of powers reasoning, deference doctrine,
+              federalism concerns, or explicit discussion of institutional competence.
+
+      - "authority_to_intervene": integer (only relevant if intervention_issue = 1)
+          0 = No authority to intervene discussed (or intervention_issue = 0)
+          1 = Authority acknowledged but intervention DECLINED (judicial restraint)
+          2 = Authority acknowledged and intervention EXERCISED (judicial activism)
+
+        If intervention_issue = 0, then authority_to_intervene MUST be 0.
+
+        Examples:
+        - Routine deference to agency (no substantive inter-branch discussion): {{"intervention_issue": 0, "authority_to_intervene": 0}}
+        - Court upholds statute using rational basis (declining to intervene): {{"intervention_issue": 1, "authority_to_intervene": 1}}
+        - Court strikes down legislative act as unconstitutional: {{"intervention_issue": 1, "authority_to_intervene": 2}}
+
+        BEGIN TEXT
+        {text}
+        END TEXT
+
+  rhetoric_block:
+    scope: cleaned_text
+    expected_keys:
+      - personal_experience
+      - slang_idioms
+      - poetic_style
+      - facts_feelings
+    user_template: |
+      Classify the following judicial opinion on four dimensions of professional
+      legal rhetoric. Evaluate each dimension independently.
+
+      Return exactly one JSON object containing only the listed keys.
+      All values must be integers (0, 1, or 2), not strings.
+      Do not include additional keys or explanations.
+
+      Scale:
+        0 = absent (no signal)
+        1 = substantive signal (not incidental)
+        2 = strong/central (significant feature of the opinion)
+
+      IMPORTANT: Level 1 requires substantive engagement. Incidental mentions = 0.
+
+      - "personal_experience":
+          0 = No reference to the judge's personal life experience or anecdotes
+          1 = Some reference to personal knowledge or life experience beyond the legal record
+          2 = Significant reliance on personal anecdotes or experiential knowledge
+      - "slang_idioms":
+          0 = No slang, colloquialisms, or informal language
+          1 = Some colloquial or informal expressions unusual in formal legal writing
+          2 = Significant use of slang, popular idioms, or informal rhetoric
+      - "poetic_style":
+          0 = Standard legal prose style throughout
+          1 = Some literary or rhetorical flourishes (metaphor, narrative storytelling)
+          2 = Strongly literary, poetic, or narratively stylized writing
+      - "facts_feelings":
+          0 = No description of parties' feelings, emotions, or subjective experiences
+          1 = Some reference to parties' emotional state or suffering
+          2 = Significant engagement with parties' feelings, suffering, or lived experience
+
+      Example output:
+      {{"personal_experience": 0, "slang_idioms": 0, "poetic_style": 1, "facts_feelings": 0}}
+
+      BEGIN TEXT
+      {text}
+      END TEXT
+
+  facts_norms_block:
+    scope: cleaned_text
+    expected_keys:
+      - facts_previous_instance
+      - legal_vs_factual_truth
+    user_template: |
+      Classify the following judicial opinion on two dimensions relating to
+      the treatment of facts and norms. Evaluate each dimension independently.
+
+      Return exactly one JSON object containing only the listed keys.
+      All values must be integers (0, 1, or 2), not strings.
+      Do not include additional keys or explanations.
+
+      Scale:
+        0 = absent (no signal)
+        1 = substantive signal (shapes reasoning, not incidental)
+        2 = strong/central (key to the argument)
+
+      - "facts_previous_instance":
+          0 = No substantive reference to facts from prior proceedings beyond minimal recitation
+          1 = Some substantive reliance on factual findings from lower courts or prior proceedings
+          2 = Significant engagement with factual findings from prior proceedings that shapes the analysis
+      - "legal_vs_factual_truth":
+          0 = No distinction drawn between legal truth and factual/empirical truth
+          1 = Some acknowledgment that legal standards may diverge from factual reality
+          2 = Explicit discussion of how legal truth (what the law deems established) differs
+              from factual or empirical truth
+
+      Example output:
+      {{"facts_previous_instance": 1, "legal_vs_factual_truth": 0}}
+
+      BEGIN TEXT
+      {text}
+      END TEXT
+
+  relational_block:
+    scope: cleaned_text
+    expected_keys:
+      - relational_perspective
+      - individual_rights
+      - community_reference
+    user_template: |
+      Classify the following judicial opinion on three dimensions relating to
+      relational vs. individualist perspectives. Evaluate each dimension independently.
+
+      Return exactly one JSON object containing only the listed keys.
+      All values must be integers (0, 1, or 2), not strings.
+      Do not include additional keys or explanations.
+
+      Scale:
+        0 = absent (no signal)
+        1 = substantive signal (shapes reasoning, not incidental)
+        2 = strong/central (key to the argument)
+
+      - "relational_perspective":
+          0 = No relational framing — parties treated as abstract legal actors
+          1 = Some attention to the relationship between parties or their social context
+          2 = Significant relational framing — reasoning shaped by parties' relationship context
+      - "individual_rights":
+          0 = No significant individual-rights framing
+          1 = Some framing in terms of individual rights, entitlements, or personal liberties
+          2 = Reasoning strongly grounded in individual rights analysis
+      - "community_reference":
+          0 = No reference to community interests or broader social context
+          1 = Some reference to community interests, social impact, or public welfare
+          2 = Reasoning significantly shaped by community or social considerations
+
+      Example output:
+      {{"relational_perspective": 0, "individual_rights": 1, "community_reference": 0}}
+
+      BEGIN TEXT
+      {text}
+      END TEXT
+
+  metadata_block:
+    scope: cleaned_text
+    expected_keys:
+      - outcome_of_decision
+      - field_of_law
+      - institution_of_intervention
+    user_template: |
+      Classify the following judicial opinion on three metadata dimensions.
+      These are categorical — return the best-matching string label.
+
+      Return exactly one JSON object containing only the listed keys.
+      All values must be strings from the allowed lists below.
+      Do not include additional keys or explanations.
+
+      - "outcome_of_decision": string
+          "accepted" = Appeal/petition granted or reversed in favor of petitioner
+          "rejected" = Appeal/petition denied or affirmed against petitioner
+          "partial" = Partially granted, remanded, or mixed outcome
+          "other" = Other disposition (dismissed, vacated, etc.)
+
+      - "field_of_law": string — the PRIMARY field of law
+          "constitutional" | "criminal" | "civil_rights" | "administrative" |
+          "labor" | "tax" | "property" | "contract" | "tort" | "corporate" |
+          "family" | "immigration" | "environmental" | "other"
+
+      - "institution_of_intervention": string — which institution is the target
+          of judicial intervention or deference (if any)
+          "none" = No institutional intervention discussed
+          "executive" = Executive branch
+          "legislative" = Legislature (Congress, state legislature)
+          "judicial" = Other courts (lower courts, state courts)
+          "agency" = Administrative agency
+          "state" = State government (federalism context)
+
+      Example output:
+      {{"outcome_of_decision": "rejected", "field_of_law": "constitutional", "institution_of_intervention": "legislative"}}
+
+      BEGIN TEXT
+      {text}
+      END TEXT

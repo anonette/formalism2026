@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "segment_id": "11243404_seg1",
+    "block": "facts_norms_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 6633,
+    "completion_tokens": 18,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:22:08.252270+00:00"
+  },
+  "raw_content": "{\"facts_previous_instance\": 0, \"legal_vs_factual_truth\": 0}",
+  "parsed": {
+    "facts_previous_instance": 0,
+    "legal_vs_factual_truth": 0
+  }
+}

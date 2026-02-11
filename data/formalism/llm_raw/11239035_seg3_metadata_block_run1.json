@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11239035_seg3",
+    "block": "metadata_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 13211,
+    "completion_tokens": 35,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:19:31.015974+00:00"
+  },
+  "raw_content": "{\n  \"outcome_of_decision\": \"rejected\",\n  \"field_of_law\": \"criminal\",\n  \"institution_of_intervention\": \"judicial\"\n}",
+  "parsed": {
+    "outcome_of_decision": "rejected",
+    "field_of_law": "criminal",
+    "institution_of_intervention": "judicial"
+  }
+}

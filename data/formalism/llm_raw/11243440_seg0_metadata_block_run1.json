@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "segment_id": "11243440_seg0",
+    "block": "metadata_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 8602,
+    "completion_tokens": 34,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:30:18.875785+00:00"
+  },
+  "raw_content": "{\n  \"outcome_of_decision\": \"accepted\",\n  \"field_of_law\": \"administrative\",\n  \"institution_of_intervention\": \"agency\"\n}",
+  "parsed": {
+    "outcome_of_decision": "accepted",
+    "field_of_law": "administrative",
+    "institution_of_intervention": "agency"
+  }
+}

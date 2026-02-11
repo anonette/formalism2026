@@ -1,0 +1,200 @@
+{
+  "legal_intro": {
+    "2": 166,
+    "1": 43,
+    "0": 15,
+    "<NA>": 15
+  },
+  "policy_intro": {
+    "0": 187,
+    "1": 39,
+    "<NA>": 10,
+    "2": 3
+  },
+  "ideological_intro": {
+    "0": 192,
+    "1": 29,
+    "<NA>": 10,
+    "2": 8
+  },
+  "facts_in_intro": {
+    "0": 94,
+    "1": 88,
+    "2": 43,
+    "<NA>": 14
+  },
+  "jurisdiction_intro": {
+    "1": 76,
+    "2": 74,
+    "0": 74,
+    "<NA>": 15
+  },
+  "extra_legal_research": {
+    "0": 203,
+    "1": 27,
+    "<NA>": 7,
+    "2": 2
+  },
+  "cultural_references": {
+    "0": 222,
+    "1": 11,
+    "<NA>": 6
+  },
+  "interdisciplinary_differences": {
+    "0": 230,
+    "1": 4,
+    "<NA>": 3,
+    "2": 2
+  },
+  "balancing": {
+    "0": 191,
+    "2": 27,
+    "1": 16,
+    "<NA>": 5
+  },
+  "statutory_purpose": {
+    "0": 173,
+    "1": 28,
+    "2": 25,
+    "<NA>": 13
+  },
+  "principles_invoked": {
+    "0": 136,
+    "1": 62,
+    "2": 32,
+    "<NA>": 9
+  },
+  "first_person_reflection": {
+    "0": 141,
+    "1": 98
+  },
+  "discretion_acknowledged": {
+    "0": 107,
+    "1": 96,
+    "2": 19,
+    "<NA>": 17
+  },
+  "difficulty_acknowledged": {
+    "1": 93,
+    "0": 80,
+    "2": 40,
+    "<NA>": 26
+  },
+  "intervention_issue": {
+    "1": 154,
+    "0": 80,
+    "<NA>": 5
+  },
+  "authority_to_intervene": {
+    "2": 97,
+    "0": 80,
+    "1": 48,
+    "<NA>": 14
+  },
+  "innovation_claim": {
+    "0": 158,
+    "1": 54,
+    "2": 14,
+    "<NA>": 13
+  },
+  "implementation_concern": {
+    "0": 152,
+    "1": 53,
+    "<NA>": 21,
+    "2": 13
+  },
+  "forwarded_for_implementation": {
+    "0": 177,
+    "1": 29,
+    "2": 22,
+    "<NA>": 11
+  },
+  "overcoming_implementation": {
+    "0": 225,
+    "<NA>": 8,
+    "1": 6
+  },
+  "personal_experience": {
+    "0": 235,
+    "<NA>": 3,
+    "1": 1
+  },
+  "slang_idioms": {
+    "0": 222,
+    "1": 12,
+    "<NA>": 5
+  },
+  "poetic_style": {
+    "0": 203,
+    "1": 22,
+    "<NA>": 11,
+    "2": 3
+  },
+  "facts_feelings": {
+    "0": 193,
+    "1": 31,
+    "2": 8,
+    "<NA>": 7
+  },
+  "facts_previous_instance": {
+    "0": 122,
+    "1": 59,
+    "2": 44,
+    "<NA>": 14
+  },
+  "legal_vs_factual_truth": {
+    "0": 179,
+    "1": 42,
+    "<NA>": 15,
+    "2": 3
+  },
+  "relational_perspective": {
+    "0": 177,
+    "1": 53,
+    "<NA>": 8,
+    "2": 1
+  },
+  "individual_rights": {
+    "0": 104,
+    "2": 84,
+    "1": 34,
+    "<NA>": 17
+  },
+  "community_reference": {
+    "0": 137,
+    "1": 80,
+    "<NA>": 12,
+    "2": 10
+  },
+  "outcome_of_decision": {
+    "rejected": 89,
+    "accepted": 88,
+    "partial": 43,
+    "nan": 10,
+    "other": 9
+  },
+  "field_of_law": {
+    "constitutional": 67,
+    "administrative": 46,
+    "criminal": 41,
+    "civil_rights": 29,
+    "immigration": 18,
+    "environmental": 10,
+    "tort": 9,
+    "nan": 6,
+    "labor": 4,
+    "corporate": 4,
+    "tax": 2,
+    "other": 2,
+    "contract": 1
+  },
+  "institution_of_intervention": {
+    "judicial": 104,
+    "agency": 46,
+    "state": 27,
+    "executive": 25,
+    "legislative": 14,
+    "nan": 13,
+    "none": 10
+  }
+}

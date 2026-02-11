@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "segment_id": "11243340_seg1",
+    "block": "rhetoric_block",
+    "run": 2,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 6125,
+    "completion_tokens": 34,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:21:14.871451+00:00"
+  },
+  "raw_content": "{\"personal_experience\": 0, \"slang_idioms\": 0, \"poetic_style\": 0, \"facts_feelings\": 0}",
+  "parsed": {
+    "personal_experience": 0,
+    "slang_idioms": 0,
+    "poetic_style": 0,
+    "facts_feelings": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "segment_id": "11243435_seg0",
+    "block": "institutional_block",
+    "run": 1,
+    "attempt": 1,
+    "model": "gpt-4o",
+    "prompt_tokens": 11267,
+    "completion_tokens": 21,
+    "finish_reason": "stop",
+    "timestamp": "2026-02-11T20:29:15.630859+00:00"
+  },
+  "raw_content": "{\n  \"intervention_issue\": 1,\n  \"authority_to_intervene\": 2\n}",
+  "parsed": {
+    "intervention_issue": 1,
+    "authority_to_intervene": 2
+  }
+}
