@@ -1,0 +1,169 @@
+========================================================================
+  POST-RUN DIAGNOSTICS REPORT — Formalism Pipeline v3.1
+========================================================================
+
+------------------------------------------------------------------------
+  1. PER-VARIABLE DISTRIBUTIONS
+------------------------------------------------------------------------
+
+  Layer: CORE (14 variables)
+  Variable                                n     p0     p1     p2  Flags
+  --------------------------------------------------------------------
+  legal_intro                           224  0.067  0.192  0.741  
+  policy_intro                          229  0.817  0.170  0.013  SPARSE-P2
+  ideological_intro                     229  0.838  0.127  0.035  SPARSE-P2
+  extra_legal_research                  232  0.875  0.116  0.009  SPARSE-P2
+  balancing                             234  0.816  0.068  0.115  
+  statutory_purpose                     226  0.765  0.124  0.111  
+  principles_invoked                    230  0.591  0.270  0.139  
+  first_person_reflection               239  0.590  0.410  0.000  SPARSE-P2
+  discretion_acknowledged               222  0.482  0.432  0.086  
+  difficulty_acknowledged               213  0.376  0.437  0.188  
+  intervention_issue                    234  0.342  0.658  0.000  MID-INFLATED, SPARSE-P2
+  authority_to_intervene                225  0.356  0.213  0.431  
+  innovation_claim                      226  0.699  0.239  0.062  
+  implementation_concern                218  0.697  0.243  0.060  
+
+  Layer: EXPERIMENTAL (15 variables)
+  Variable                                n     p0     p1     p2  Flags
+  --------------------------------------------------------------------
+  facts_in_intro                        225  0.418  0.391  0.191  
+  jurisdiction_intro                    224  0.330  0.339  0.330  
+  cultural_references                   233  0.953  0.047  0.000  SPARSE-P2
+  interdisciplinary_differences         236  0.975  0.017  0.008  SPARSE-P2
+  forwarded_for_implementation          228  0.776  0.127  0.096  
+  overcoming_implementation             231  0.974  0.026  0.000  SPARSE-P2
+  personal_experience                   236  0.996  0.004  0.000  SPARSE-P2
+  slang_idioms                          234  0.949  0.051  0.000  SPARSE-P2
+  poetic_style                          228  0.890  0.096  0.013  SPARSE-P2
+  facts_feelings                        232  0.832  0.134  0.034  SPARSE-P2
+  facts_previous_instance               225  0.542  0.262  0.196  
+  legal_vs_factual_truth                224  0.799  0.188  0.013  SPARSE-P2
+  relational_perspective                231  0.766  0.229  0.004  SPARSE-P2
+  individual_rights                     222  0.468  0.153  0.378  
+  community_reference                   227  0.604  0.352  0.044  SPARSE-P2
+
+------------------------------------------------------------------------
+  2. DOUBLE-RUN INSTABILITY
+------------------------------------------------------------------------
+
+  Variable                            Segments Unstable     Rate
+  ------------------------------------------------------------
+  difficulty_acknowledged                  239       23    9.6%
+  implementation_concern                   239       18    7.5%
+  discretion_acknowledged                  239       14    5.9%
+  individual_rights                        239       14    5.9%
+  legal_intro                              239       12    5.0%
+  jurisdiction_intro                       239       12    5.0%
+  legal_vs_factual_truth                   239       12    5.0%
+  facts_in_intro                           239       11    4.6%
+  authority_to_intervene                   239       11    4.6%
+  facts_previous_instance                  239       11    4.6%
+  statutory_purpose                        239       10    4.2%
+  innovation_claim                         239       10    4.2%
+  institution_of_intervention              239       10    4.2%
+  community_reference                      239        9    3.8%
+  poetic_style                             239        8    3.3%
+  forwarded_for_implementation             239        8    3.3%
+  policy_intro                             239        7    2.9%
+  outcome_of_decision                      239        7    2.9%
+  ideological_intro                        239        7    2.9%
+  principles_invoked                       239        6    2.5%
+  relational_perspective                   239        5    2.1%
+  overcoming_implementation                239        5    2.1%
+  extra_legal_research                     239        4    1.7%
+  facts_feelings                           239        4    1.7%
+  cultural_references                      239        3    1.3%
+  field_of_law                             239        3    1.3%
+  balancing                                239        2    0.8%
+  intervention_issue                       239        2    0.8%
+  slang_idioms                             239        2    0.8%
+
+------------------------------------------------------------------------
+  3. TENET-LEVEL CRONBACH'S ALPHA (Internal Consistency)
+------------------------------------------------------------------------
+
+  Tenet                                      Alpha Items  Interpretation
+  --------------------------------------------------------------------
+  T1_legal_autonomy                         -0.390     4  Unacceptable
+  T2_textual_determinacy                     0.284     3  Unacceptable
+  T3_judicial_impersonality                  0.708     3  Acceptable
+  T4_institutional_restraint                 0.862     2  Good
+  T5_doctrine_over_consequences              0.490     2  Unacceptable
+
+  Benchmarks: >= 0.70 acceptable | >= 0.80 good | >= 0.90 excellent
+  Note: Low alpha may indicate items measure different sub-constructs
+        (expected for broad tenets) rather than poor instrument quality.
+
+------------------------------------------------------------------------
+  4. SENSITIVITY TEST: formalism_overall SCENARIOS
+------------------------------------------------------------------------
+
+  Scenario A_core_only:
+    Core 14 variables, T1-T5 (current instrument)
+    Mean=-0.1715  Std=0.1852  Median=-0.1500  N=225
+
+  Scenario B_with_rhetoric:
+    Core + rhetoric vars (personal_experience, slang_idioms, poetic_style, facts_feelings) added to T3
+    Mean=-0.1046  Std=0.1522  Median=-0.0565  N=239
+    Spearman correlation with baseline: 0.6536
+
+  Scenario C_with_relational:
+    Core + relational tenet T6 (relational_perspective, individual_rights, community_reference)
+    Mean=-0.1070  Std=0.1449  Median=-0.0667  N=239
+    Spearman correlation with baseline: 0.5922
+
+  Scenario D_all_experimental:
+    Core + ALL experimental vars added to their tenets
+    Mean=-0.0816  Std=0.1077  Median=-0.0575  N=239
+    Spearman correlation with baseline: 0.5209
+
+  Interpretation: High correlation (> 0.95) = experimental vars add noise,
+  not signal. Low correlation (< 0.85) = experimental vars capture distinct
+  construct — investigate before integrating.
+
+------------------------------------------------------------------------
+  5. LAYER COMPARISON: Core vs Experimental
+------------------------------------------------------------------------
+
+  CORE:
+    Variables:       14
+    Mean p1 rate:    0.264
+    Max p1 rate:     0.658
+    Sparse p2 vars:  5
+    Mid-inflated:    1
+
+  EXPERIMENTAL:
+    Variables:       15
+    Mean p1 rate:    0.161
+    Max p1 rate:     0.391
+    Sparse p2 vars:  10
+    Mid-inflated:    0
+
+------------------------------------------------------------------------
+  6. HIGH CORRELATIONS (|r| > 0.40, Spearman)
+------------------------------------------------------------------------
+  difficulty_acknowledged        x T3_judicial_impersonality_score r=-0.899
+  intervention_issue             x authority_to_intervene         r=+0.891
+  discretion_acknowledged        x T3_judicial_impersonality_score r=-0.863
+  innovation_claim               x T5_doctrine_over_consequences_score r=-0.808
+  implementation_concern         x T5_doctrine_over_consequences_score r=-0.799
+  legal_intro                    x T1_legal_autonomy_score        r=+0.792
+  discretion_acknowledged        x difficulty_acknowledged        r=+0.748
+  principles_invoked             x T2_textual_determinacy_score   r=-0.721
+  authority_to_intervene         x T4_institutional_restraint_score r=-0.701
+  first_person_reflection        x T3_judicial_impersonality_score r=-0.633
+  ideological_intro              x principles_invoked             r=+0.620
+  balancing                      x T2_textual_determinacy_score   r=-0.619
+  policy_intro                   x T1_legal_autonomy_score        r=-0.615
+  ideological_intro              x T1_legal_autonomy_score        r=-0.573
+  extra_legal_research           x T1_legal_autonomy_score        r=-0.560
+  T3_judicial_impersonality_score x T5_doctrine_over_consequences_score r=+0.546
+  statutory_purpose              x T2_textual_determinacy_score   r=-0.541
+  difficulty_acknowledged        x T5_doctrine_over_consequences_score r=-0.532
+  innovation_claim               x T3_judicial_impersonality_score r=-0.515
+  discretion_acknowledged        x T5_doctrine_over_consequences_score r=-0.507
+
+========================================================================
+  END OF DIAGNOSTICS REPORT
+========================================================================

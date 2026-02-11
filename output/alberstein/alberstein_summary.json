@@ -1,0 +1,277 @@
+{
+  "framework": "Alberstein 8-parameter formalism",
+  "n_segments": 239,
+  "n_cases": 100,
+  "overall": {
+    "mean": -0.098,
+    "median": -0.0669,
+    "std": 0.1102
+  },
+  "parameters": {
+    "P1": {
+      "label": "Introduction & Framing",
+      "mean": 0.1563,
+      "median": 0.2102,
+      "std": 0.1833,
+      "n": 236,
+      "variables": [
+        "legal_intro",
+        "policy_intro",
+        "ideological_intro",
+        "facts_in_intro",
+        "jurisdiction_intro"
+      ]
+    },
+    "P2": {
+      "label": "Extra-Legal Arguments",
+      "mean": -0.0395,
+      "median": 0.0,
+      "std": 0.1062,
+      "n": 236,
+      "variables": [
+        "extra_legal_research",
+        "cultural_references",
+        "interdisciplinary_differences"
+      ]
+    },
+    "P3": {
+      "label": "Policy & Principles",
+      "mean": -0.1981,
+      "median": -0.1667,
+      "std": 0.2265,
+      "n": 236,
+      "variables": [
+        "balancing",
+        "statutory_purpose",
+        "principles_invoked"
+      ]
+    },
+    "P4": {
+      "label": "Discretion & Choice",
+      "mean": -0.2971,
+      "median": -0.3333,
+      "std": 0.2484,
+      "n": 239,
+      "variables": [
+        "discretion_acknowledged",
+        "difficulty_acknowledged",
+        "first_person_reflection"
+      ]
+    },
+    "P5": {
+      "label": "Facts vs. Norms",
+      "mean": -0.179,
+      "median": -0.1667,
+      "std": 0.2252,
+      "n": 236,
+      "variables": [
+        "facts_feelings",
+        "facts_previous_instance",
+        "legal_vs_factual_truth"
+      ]
+    },
+    "P6": {
+      "label": "Traditional Boundaries",
+      "mean": -0.2028,
+      "median": -0.1923,
+      "std": 0.1957,
+      "n": 236,
+      "variables": [
+        "intervention_issue",
+        "authority_to_intervene",
+        "innovation_claim",
+        "implementation_concern",
+        "forwarded_for_implementation",
+        "overcoming_implementation"
+      ]
+    },
+    "P7": {
+      "label": "Professional Rhetoric",
+      "mean": -0.0297,
+      "median": 0.0,
+      "std": 0.0883,
+      "n": 236,
+      "variables": [
+        "personal_experience",
+        "slang_idioms",
+        "poetic_style"
+      ]
+    },
+    "P8": {
+      "label": "Relational Framing & Law in Action",
+      "mean": 0.029,
+      "median": 0.0,
+      "std": 0.2029,
+      "n": 236,
+      "variables": [
+        "relational_perspective",
+        "individual_rights",
+        "community_reference"
+      ]
+    }
+  },
+  "inter_parameter_correlations": {
+    "P1_x_P2": 0.3466,
+    "P1_x_P3": 0.4389,
+    "P1_x_P4": 0.2355,
+    "P1_x_P5": 0.3583,
+    "P1_x_P6": 0.0825,
+    "P1_x_P7": 0.2218,
+    "P1_x_P8": 0.0899,
+    "P2_x_P3": 0.3654,
+    "P2_x_P4": 0.2804,
+    "P2_x_P5": 0.1909,
+    "P2_x_P6": 0.1299,
+    "P2_x_P7": 0.1841,
+    "P2_x_P8": 0.1003,
+    "P3_x_P4": 0.2787,
+    "P3_x_P5": 0.1344,
+    "P3_x_P6": 0.2065,
+    "P3_x_P7": 0.198,
+    "P3_x_P8": 0.0009,
+    "P4_x_P5": 0.221,
+    "P4_x_P6": 0.2049,
+    "P4_x_P7": 0.2136,
+    "P4_x_P8": 0.0714,
+    "P5_x_P6": 0.052,
+    "P5_x_P7": 0.2198,
+    "P5_x_P8": 0.0353,
+    "P6_x_P7": 0.1958,
+    "P6_x_P8": -0.0661,
+    "P7_x_P8": -0.1423
+  },
+  "by_author": {
+    "Alito": {
+      "n": 17,
+      "P_overall_mean": -0.0688,
+      "P1": 0.226,
+      "P2": -0.0123,
+      "P3": -0.0784,
+      "P4": -0.299,
+      "P5": -0.1373,
+      "P6": -0.2006,
+      "P7": -0.049,
+      "P8": 0.0
+    },
+    "Barrett": {
+      "n": 14,
+      "P_overall_mean": -0.0408,
+      "P1": 0.1799,
+      "P2": -0.0357,
+      "P3": -0.0833,
+      "P4": -0.2143,
+      "P5": -0.1548,
+      "P6": -0.0959,
+      "P7": -0.0238,
+      "P8": 0.1012
+    },
+    "Court": {
+      "n": 57,
+      "P_overall_mean": -0.0827,
+      "P1": 0.17,
+      "P2": -0.0197,
+      "P3": -0.1813,
+      "P4": -0.1915,
+      "P5": -0.1667,
+      "P6": -0.2609,
+      "P7": -0.0073,
+      "P8": -0.0044
+    },
+    "Gorsuch": {
+      "n": 21,
+      "P_overall_mean": -0.0777,
+      "P1": 0.2183,
+      "P2": -0.0125,
+      "P3": -0.1583,
+      "P4": -0.3849,
+      "P5": -0.1542,
+      "P6": -0.1626,
+      "P7": -0.0417,
+      "P8": 0.0625
+    },
+    "Jackson": {
+      "n": 30,
+      "P_overall_mean": -0.1857,
+      "P1": 0.072,
+      "P2": -0.0573,
+      "P3": -0.3363,
+      "P4": -0.4889,
+      "P5": -0.2292,
+      "P6": -0.1836,
+      "P7": -0.0536,
+      "P8": -0.0298
+    },
+    "Kagan": {
+      "n": 8,
+      "P_overall_mean": -0.1372,
+      "P1": 0.1065,
+      "P2": -0.0521,
+      "P3": -0.2917,
+      "P4": -0.4167,
+      "P5": -0.2083,
+      "P6": -0.1939,
+      "P7": -0.0417,
+      "P8": -0.0
+    },
+    "Kavanaugh": {
+      "n": 14,
+      "P_overall_mean": -0.0572,
+      "P1": 0.2611,
+      "P2": -0.0253,
+      "P3": -0.119,
+      "P4": -0.3333,
+      "P5": -0.0357,
+      "P6": -0.2111,
+      "P7": -0.0119,
+      "P8": 0.0179
+    },
+    "Per Curiam": {
+      "n": 14,
+      "P_overall_mean": -0.0488,
+      "P1": 0.2278,
+      "P2": -0.0402,
+      "P3": -0.1786,
+      "P4": -0.119,
+      "P5": -0.131,
+      "P6": -0.245,
+      "P7": 0.0,
+      "P8": 0.0952
+    },
+    "Roberts": {
+      "n": 3,
+      "P_overall_mean": -0.02,
+      "P1": 0.2955,
+      "P2": 0.0,
+      "P3": -0.0556,
+      "P4": -0.0556,
+      "P5": -0.1111,
+      "P6": -0.2891,
+      "P7": 0.0,
+      "P8": 0.0556
+    },
+    "Sotomayor": {
+      "n": 27,
+      "P_overall_mean": -0.1818,
+      "P1": -0.0139,
+      "P2": -0.1073,
+      "P3": -0.3364,
+      "P4": -0.3302,
+      "P5": -0.3827,
+      "P6": -0.2403,
+      "P7": -0.0895,
+      "P8": 0.0463
+    },
+    "Thomas": {
+      "n": 26,
+      "P_overall_mean": -0.0673,
+      "P1": 0.174,
+      "P2": -0.0329,
+      "P3": -0.1538,
+      "P4": -0.3333,
+      "P5": -0.1186,
+      "P6": -0.1477,
+      "P7": 0.0,
+      "P8": 0.0737
+    }
+  }
+}

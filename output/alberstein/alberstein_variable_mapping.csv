@@ -1,0 +1,30 @@
+parameter,parameter_label,variable,direction,weight,description
+P1,Introduction & Framing,legal_intro,1,1.0,Legal question framing
+P1,Introduction & Framing,policy_intro,-1,1.0,Policy problem framing
+P1,Introduction & Framing,ideological_intro,-1,1.0,Ideological/value framing
+P1,Introduction & Framing,facts_in_intro,-1,0.7,Factual narrative framing (exp.)
+P1,Introduction & Framing,jurisdiction_intro,1,0.7,Jurisdictional/procedural framing (exp.)
+P2,Extra-Legal Arguments,extra_legal_research,-1,1.0,Non-legal disciplines
+P2,Extra-Legal Arguments,cultural_references,-1,0.7,Cultural context refs (exp.)
+P2,Extra-Legal Arguments,interdisciplinary_differences,-1,0.7,Cross-disciplinary reasoning (exp.)
+P3,Policy & Principles,balancing,-1,1.0,Balancing competing interests
+P3,Policy & Principles,statutory_purpose,-1,1.0,Purpose-driven interpretation
+P3,Policy & Principles,principles_invoked,-1,1.0,Abstract legal principles
+P4,Discretion & Choice,discretion_acknowledged,-1,1.0,Acknowledges judicial discretion
+P4,Discretion & Choice,difficulty_acknowledged,-1,1.0,Acknowledges interpretive difficulty
+P4,Discretion & Choice,first_person_reflection,-1,1.0,First-person judicial reflection
+P5,Facts vs. Norms,facts_feelings,-1,1.0,Emotional/empathetic language
+P5,Facts vs. Norms,facts_previous_instance,-1,1.0,Facts from prior proceedings
+P5,Facts vs. Norms,legal_vs_factual_truth,-1,1.0,Legal vs. factual truth distinction
+P6,Traditional Boundaries,intervention_issue,-1,0.5,Institutional intervention discussed
+P6,Traditional Boundaries,authority_to_intervene,-1,1.0,Authority exercised (activism)
+P6,Traditional Boundaries,innovation_claim,-1,1.0,Claims legal innovation
+P6,Traditional Boundaries,implementation_concern,-1,1.0,Implementation consequences
+P6,Traditional Boundaries,forwarded_for_implementation,-1,0.7,Forwards for implementation (exp.)
+P6,Traditional Boundaries,overcoming_implementation,-1,0.7,Overcoming barriers (exp.)
+P7,Professional Rhetoric,personal_experience,-1,1.0,Personal experience references
+P7,Professional Rhetoric,slang_idioms,-1,1.0,Colloquial/idiomatic language
+P7,Professional Rhetoric,poetic_style,-1,1.0,Literary/poetic expression
+P8,Relational Framing & Law in Action,relational_perspective,-1,1.0,Relational/community framing
+P8,Relational Framing & Law in Action,individual_rights,1,1.0,Atomistic individual rights
+P8,Relational Framing & Law in Action,community_reference,-1,1.0,Community/social context

@@ -1,0 +1,342 @@
+============================================================================
+  ALBERSTEIN FORMALISM ANALYSIS REPORT
+============================================================================
+  Sample: 239 segments from 100 cases
+  Generated: 2026-02-12 00:21
+
+  This report maps the pipeline's 32 variables onto Michal Alberstein's
+  eight multidimensional parameters of formalism. Each parameter captures
+  a distinct axis along which judicial writing can be more or less
+  formalistic. The analysis reveals how formalism is never 'pure' --
+  opinions combine formalistic elements with non-formalistic ones in
+  complex, parameter-specific patterns.
+
+----------------------------------------------------------------------------
+  1. OVERALL FORMALISM SUMMARY
+----------------------------------------------------------------------------
+  Mean:   -0.0980
+  Median: -0.0669
+  Std:    0.1102
+  Min:    -0.5000
+  Max:    0.0800
+  N:      239
+
+  Formalist (>0):      13.8% of segments
+  Anti-formalist (<0): 85.8% of segments
+
+  INTERPRETATION: The sample is near-neutral, combining formalist and
+  anti-formalist elements in roughly equal measure -- confirming
+  Alberstein's thesis that 'contemporary decision making in law combines
+  formalistic with non-formalistic expressions.'
+
+----------------------------------------------------------------------------
+  2. PARAMETER-BY-PARAMETER ANALYSIS
+----------------------------------------------------------------------------
+
+  P1: Introduction & Framing
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Mean: 0.1563  |  Median: 0.2102  |  Std: 0.1833  |  N: 236
+
+    Alberstein's Claim:
+    Formalism begins at the very framing of a case. A formalist judge
+    presents the case as a purely legal question to be resolved by applying
+    established rules, while an anti-formalist begins with the social
+    problem or policy context.
+
+    Our Findings:
+    Component Variables:
+      - legal_intro: mean=1.674, n=224  [Legal question framing]
+      - policy_intro: mean=0.197, n=229  [Policy problem framing]
+      - ideological_intro: mean=0.197, n=229  [Ideological/value framing]
+      - facts_in_intro: mean=0.773, n=225  [Factual narrative framing (exp.)]
+      - jurisdiction_intro: mean=1.000, n=224  [Jurisdictional/procedural framing (exp.)]
+
+    This parameter scores formalist (mean=0.156), suggesting the sample
+    maintains formalist practices in this dimension.
+
+  P2: Extra-Legal Arguments
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Mean: -0.0395  |  Median: 0.0000  |  Std: 0.1062  |  N: 236
+
+    Alberstein's Claim:
+    Formalists insist that law is autonomous and self-contained. Reliance on
+    extra-legal arguments -- economics, sociology, empirical studies --
+    signals departure from the formalist ideal of legal self-sufficiency.
+
+    Our Findings:
+    Component Variables:
+      - extra_legal_research: mean=0.134, n=232  [Non-legal disciplines]
+      - cultural_references: mean=0.047, n=233  [Cultural context refs (exp.)]
+      - interdisciplinary_differences: mean=0.034, n=236  [Cross-disciplinary reasoning (exp.)]
+
+    This parameter is near-neutral (mean=-0.040), indicating mixed formalist
+    and anti-formalist tendencies.
+
+  P3: Policy & Principles
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Mean: -0.1981  |  Median: -0.1667  |  Std: 0.2265  |  N: 236
+
+    Alberstein's Claim:
+    Formalism favors rule-based reasoning over open-ended balancing or
+    policy analysis. Reliance on principles, balancing tests, and purposive
+    interpretation reflects indeterminacy -- the antithesis of the formalist
+    commitment to textual determinacy.
+
+    Our Findings:
+    Component Variables:
+      - balancing: mean=0.299, n=234  [Balancing competing interests]
+      - statutory_purpose: mean=0.345, n=226  [Purpose-driven interpretation]
+      - principles_invoked: mean=0.548, n=230  [Abstract legal principles]
+
+    This parameter scores anti-formalist (mean=-0.198), indicating that
+    whether the opinion relies on open-ended balancing of interests,
+    purposive statutory interpretation, or abstract legal principles rather
+    than determinate textual rules.
+
+  P4: Discretion & Choice
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Mean: -0.2971  |  Median: -0.3333  |  Std: 0.2484  |  N: 239
+
+    Alberstein's Claim:
+    The formalist judge denies that discretion plays a role. Decisions are
+    presented as compelled by law, not chosen. Acknowledging difficulty or
+    personal reflection reveals the anti-formalist recognition that judging
+    involves choice.
+
+    Our Findings:
+    Component Variables:
+      - discretion_acknowledged: mean=0.604, n=222  [Acknowledges judicial discretion]
+      - difficulty_acknowledged: mean=0.812, n=213  [Acknowledges interpretive difficulty]
+      - first_person_reflection: mean=0.410, n=239  [First-person judicial reflection]
+
+    This parameter scores anti-formalist (mean=-0.297), indicating that
+    whether the judge acknowledges judicial discretion, interpretive
+    difficulty, or the judge's own role in shaping the outcome.
+
+  P5: Facts vs. Norms
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Mean: -0.1790  |  Median: -0.1667  |  Std: 0.2252  |  N: 236
+
+    Alberstein's Claim:
+    Formalism maintains a sharp boundary between fact and law. Anti-
+    formalist opinions blur this boundary by weaving factual narratives with
+    normative conclusions, attending to emotional dimensions of facts, or
+    explicitly questioning whether legal truth corresponds to empirical
+    reality.
+
+    Our Findings:
+    Component Variables:
+      - facts_feelings: mean=0.203, n=232  [Emotional/empathetic language]
+      - facts_previous_instance: mean=0.653, n=225  [Facts from prior proceedings]
+      - legal_vs_factual_truth: mean=0.214, n=224  [Legal vs. factual truth distinction]
+
+    This parameter scores anti-formalist (mean=-0.179), indicating that how
+    the opinion handles the boundary between factual findings and normative
+    conclusions -- whether it blurs or maintains the distinction.
+
+  P6: Traditional Boundaries
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Mean: -0.2028  |  Median: -0.1923  |  Std: 0.1957  |  N: 236
+
+    Alberstein's Claim:
+    Formalism demands respect for established institutional boundaries:
+    separation of powers, stare decisis, deference to legislative judgment.
+    Innovation, activism, and concern with real-world implementation signal
+    departure from the formalist commitment to institutional restraint.
+
+    Our Findings:
+    Component Variables:
+      - intervention_issue: mean=0.658, n=234  [Institutional intervention discussed]
+      - authority_to_intervene: mean=1.076, n=225  [Authority exercised (activism)]
+      - innovation_claim: mean=0.363, n=226  [Claims legal innovation]
+      - implementation_concern: mean=0.362, n=218  [Implementation consequences]
+      - forwarded_for_implementation: mean=0.320, n=228  [Forwards for implementation (exp.)]
+      - overcoming_implementation: mean=0.026, n=231  [Overcoming barriers (exp.)]
+
+    This parameter scores anti-formalist (mean=-0.203), indicating that
+    whether the opinion preserves institutional boundaries -- deference to
+    other branches, reluctance to innovate, or resistance to expanding
+    judicial reach.
+
+  P7: Professional Rhetoric
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Mean: -0.0297  |  Median: 0.0000  |  Std: 0.0883  |  N: 236
+
+    Alberstein's Claim:
+    The formalist judge writes in detached, professional prose. Departure
+    into literary flourish, colloquial idiom, or personal narrative signals
+    an anti-formalist willingness to break the conventions of impersonal
+    judicial discourse.
+
+    Our Findings:
+    Component Variables:
+      - personal_experience: mean=0.004, n=236  [Personal experience references]
+      - slang_idioms: mean=0.051, n=234  [Colloquial/idiomatic language]
+      - poetic_style: mean=0.123, n=228  [Literary/poetic expression]
+
+    This parameter is near-neutral (mean=-0.030), indicating mixed formalist
+    and anti-formalist tendencies.
+
+  P8: Relational Framing & Law in Action
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Mean: 0.0290  |  Median: 0.0000  |  Std: 0.2029  |  N: 236
+
+    Alberstein's Claim:
+    Formalism treats parties as abstract bearers of rights and duties. Anti-
+    formalism attends to relationships, community impact, and the lived
+    reality of law. This parameter captures whether the judge sees 'law in
+    the books' or 'law in action.'
+
+    Our Findings:
+    Component Variables:
+      - relational_perspective: mean=0.238, n=231  [Relational/community framing]
+      - individual_rights: mean=0.910, n=222  [Atomistic individual rights]
+      - community_reference: mean=0.441, n=227  [Community/social context]
+
+    This parameter is near-neutral (mean=0.029), indicating mixed formalist
+    and anti-formalist tendencies.
+
+----------------------------------------------------------------------------
+  3. INTER-PARAMETER CORRELATIONS
+----------------------------------------------------------------------------
+  Alberstein's key insight is that formalism is multidimensional: an
+  opinion may be formalist on one parameter and anti-formalist on another.
+  High inter-parameter correlations suggest a coherent formalist/anti-
+  formalist orientation; low correlations confirm independent dimensions.
+
+    Strongest correlations:
+      P1 (Framing) x P3 (Policy/Principles):  r = +0.439
+      P2 (Extra-Legal) x P3 (Policy/Principles):  r = +0.365
+      P1 (Framing) x P5 (Facts/Norms):  r = +0.358
+      P1 (Framing) x P2 (Extra-Legal):  r = +0.347
+      P2 (Extra-Legal) x P4 (Discretion):  r = +0.280
+
+    Weakest correlations (most independent dimensions):
+      P5 (Facts/Norms) x P6 (Boundaries):  r = +0.052
+      P5 (Facts/Norms) x P8 (Relational):  r = +0.035
+      P3 (Policy/Principles) x P8 (Relational):  r = +0.001
+
+  Mean absolute inter-parameter correlation: 0.188. This moderate
+  correlation suggests the parameters capture related but distinct aspects
+  of formalism, consistent with Alberstein's multidimensional conception.
+
+----------------------------------------------------------------------------
+  4. FORMALISM PROFILES BY JUSTICE
+----------------------------------------------------------------------------
+
+  Justice                       N      Mean       Std
+  ------------------------- -----  --------  --------
+  Roberts                       3   -0.0200    0.0159
+  Barrett                      14   -0.0408    0.0594
+  Per Curiam                   14   -0.0488    0.0764
+  Kavanaugh                    14   -0.0572    0.0786
+  Thomas                       26   -0.0673    0.0849
+  Alito                        17   -0.0688    0.0593
+  Gorsuch                      21   -0.0777    0.0867
+  Court                        57   -0.0827    0.0807
+  Kagan                         8   -0.1372    0.0950
+  Sotomayor                    27   -0.1818    0.1560
+  Jackson                      30   -0.1857    0.1410
+
+  Alberstein emphasizes that individual judicial style is a key factor in
+  formalism. The variation between justices on the Alberstein composite
+  reflects different jurisprudential commitments. See the radar chart
+  (06_radar_profile.png) for parameter-level profiles of individual
+  justices.
+
+  Most formalist: Roberts
+    P1 (Framing): +0.295
+    P2 (Extra-Legal): +0.000
+    P3 (Policy/Principles): -0.056
+    P4 (Discretion): -0.056
+    P5 (Facts/Norms): -0.111
+    P6 (Boundaries): -0.289
+    P7 (Rhetoric): +0.000
+    P8 (Relational): +0.056
+  Least formalist: Jackson
+    P1 (Framing): +0.072
+    P2 (Extra-Legal): -0.057
+    P3 (Policy/Principles): -0.336
+    P4 (Discretion): -0.489
+    P5 (Facts/Norms): -0.229
+    P6 (Boundaries): -0.184
+    P7 (Rhetoric): -0.054
+    P8 (Relational): -0.030
+
+----------------------------------------------------------------------------
+  5. FORMALISM BY OPINION TYPE
+----------------------------------------------------------------------------
+
+  unsegmented          n=   8  mean=-0.0590
+  majority             n=  60  mean=-0.0628
+  concurrence          n=  66  mean=-0.0713
+  per_curiam           n=  29  mean=-0.0814
+  unknown              n=   7  mean=-0.1069
+  dissent              n=  69  mean=-0.1648
+
+  Following Alberstein, we expect majority opinions to be more formalist
+  than dissents, as majorities bear institutional responsibility for
+  stable doctrine while dissents have greater freedom to invoke policy,
+  discretion, and non-legal arguments.
+
+----------------------------------------------------------------------------
+  6. FORMALISM BY FIELD OF LAW
+----------------------------------------------------------------------------
+
+  other                     n=   2  mean=+0.0137
+  labor                     n=   4  mean=-0.0180
+  contract                  n=   1  mean=-0.0412
+  corporate                 n=   4  mean=-0.0689
+  criminal                  n=  41  mean=-0.0730
+  administrative            n=  46  mean=-0.0814
+  tax                       n=   2  mean=-0.0839
+  civil_rights              n=  29  mean=-0.0854
+  immigration               n=  18  mean=-0.0929
+  tort                      n=   9  mean=-0.0982
+  environmental             n=  10  mean=-0.1005
+  constitutional            n=  67  mean=-0.1347
+
+  Alberstein notes that different legal domains may have different
+  cultures of formalism. Contract and property law tend toward formalism;
+  constitutional and civil rights law tend toward anti-formalism. These
+  results can be compared against that expectation.
+
+----------------------------------------------------------------------------
+  7. CONVERGENCE WITH PIPELINE FORMALISM SCORE
+----------------------------------------------------------------------------
+  Spearman correlation: r = 0.6804  (p = 6.24e-32)
+  N = 225 segments with both scores
+
+  The pipeline's formalism_overall (T1-T5 tenet mean) uses a slightly
+  different operationalization than the Alberstein 8-parameter framework.
+  The moderate correlation (r=0.680) reflects that the Alberstein
+  framework includes additional dimensions (rhetoric, facts/norms,
+  relational framing) not in the core pipeline T1-T5 index.
+
+----------------------------------------------------------------------------
+  8. KEY FINDINGS & INTERPRETATION
+----------------------------------------------------------------------------
+  Alberstein's central thesis is that 'the tendency to formalism is never
+  pure, and is part of a complex legal culture that usually combines
+  formalistic elements with non-formalistic ones.' Our empirical findings
+  bear this out:
+
+  1. 
+     The most formalist parameter is P1 (Framing, mean=+0.156), while the
+     most anti-formalist is P4 (Discretion, mean=-0.297). This 0.453-point
+     spread across parameters confirms the multidimensional nature of
+     formalism.
+
+  2. 
+     No segment in the sample scores uniformly formalist or uniformly anti-
+     formalist across all 8 parameters. Every opinion mixes elements of both
+     orientations.
+
+  3. 
+     The parameter-level analysis enables comparisons between justices, legal
+     domains, and opinion types that a single aggregate score would obscure.
+     See the visualizations for detailed patterns.
+
+============================================================================
+  END OF ALBERSTEIN ANALYSIS REPORT
+============================================================================
